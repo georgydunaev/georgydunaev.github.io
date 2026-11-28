@@ -13,15 +13,15 @@ Non-attacking AI agents, academic search indexers, and answer engines are welcom
 
 ## Obelisk Proof Assistant & Mathematical Foundations
 
-- [Obelisk Proof Assistant Portal](https://obeliskproofassistant.github.io/): Main portal for `MKTD1-system` (118 sequent-calculus entries) and `MKTD2-system` (225 constructive dependent-type theorems).
+- [Obelisk Proof Assistant Portal](https://obeliskproofassistant.github.io/): Main portal for `MKTD1-system` (a classical sequent calculus) and `MKTD2-system` (a classical dependent type theory).
 - [Obelisk LLMs Index (`llms.txt`)](https://obeliskproofassistant.github.io/llms.txt): Agent-first Markdown and JSON endpoints for Obelisk Proof Assistant.
-- [Foundations of Mathematics and the Obelisk Proof Assistant (PDF, 424 pages)](https://obeliskproofassistant.github.io/foundations.pdf): Comprehensive monograph on `MKTD1-framework`, `MKTD2-framework`, Dunaev Tagged Ordered Pairs, and Grothendieck-Tarski universes.
-- [MKTD1-system Complete Reference Manual (Markdown)](https://obeliskproofassistant.github.io/generated/manual.md): Pure Markdown export of all 118 `MKTD1-system` entries.
-- [MKTD2-system Constructive Theorem Library (Markdown)](https://obeliskproofassistant.github.io/generated/nbg_library.md): Pure Markdown export of all 225 `MKTD2-system` records.
+- [Foundations of Mathematics and the Obelisk Proof Assistant (PDF)](https://obeliskproofassistant.github.io/foundations.pdf): Comprehensive monograph on `MKTD1-framework`, `MKTD2-framework`, Dunaev Tagged Ordered Pairs, and Grothendieck-Tarski universes.
+- [MKTD1-system Complete Reference Manual (Markdown)](https://obeliskproofassistant.github.io/generated/manual.md): Markdown export of all `MKTD1-system` entries.
+- [MKTD2-system Theorem Library (Markdown)](https://obeliskproofassistant.github.io/generated/nbg_library.md): Markdown export of the `MKTD2-system` library.
 
 ## Portfolio & Interactive Pages
 
 - [Portfolio & Technical Overview](https://georgydunaev.github.io/portfolio_ai.html): Engineering and formal verification portfolio.
 - [About Me](https://georgydunaev.github.io/aboutme.html): Biography, academic background, and research interests.
-- [Yoneda Lemma Formalization Overview](https://georgydunaev.github.io/yoneda_ai.html): Constructive category theory and Yoneda embedding in `MKTD2-system`.
+- [Yoneda Lemma Formalization Overview](https://georgydunaev.github.io/yoneda_ai.html): Category theory and the Yoneda embedding in `MKTD2-system`.
 - [Anti-Vibecoding Manifesto](https://georgydunaev.github.io/antivibecoding.html): Rigorous machine-checked engineering vs. unverified code generation.
