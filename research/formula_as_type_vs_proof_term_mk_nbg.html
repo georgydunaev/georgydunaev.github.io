@@ -103,7 +103,7 @@
   <div class="container">
     <div class="topbar">
       <div><a href="../">[Home]</a> &middot; <a href="../about.html">[About]</a></div>
-      <div><a href="formula_as_type_vs_proof_term_mk_nbg.md">[Raw .md]</a></div>
+      <div><a href="formula_as_type_vs_proof_term_mk_nbg.md">[Source]</a></div>
     </div>
     <h1 id="formulas-as-types-proofs-as-terms-compile-time-soundness-of-the-obelisk-mk-nbg-kernel">Formulas as Types, Proofs as Terms: Compile-Time Soundness of the Obelisk MK/NBG Kernel</h1>
 <p><strong>Author:</strong> Georgy Dunaev</p>
@@ -177,9 +177,9 @@ theorem thm_dunaev_proj :
     is a general Class term, not a verified Set!</code></pre>
 <p>Thus <code>R = { x | x notin x }</code> exists legitimately as a proper class in</p>
 <p><code>ClassSort</code>, and the <em>theorem</em> <code>Set(R) -&gt; Bot</code> has a positive constructive</p>
-<p>proof term (<code>thm_russell_not_set</code>), while its negation never compiles. The</p>
-<p>paradox is not refuted mathematically at runtime — it is **unrepresentable</p>
-<p>at type-check time**.</p>
+<p>proof term (<code>proofRussellClassNotSet</code>). Its negation is a well-formed type too;</p>
+<p>if the theory is consistent, no term of that type exists, so the kernel never</p>
+<p>accepts a proof of it.</p>
 <hr>
 <h2 id="4-consequences">4. Consequences</h2>
 <ol>

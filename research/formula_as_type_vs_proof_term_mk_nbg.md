@@ -92,9 +92,9 @@ theorem bad_2 : exists (y:Set). y = { x | x in x -> Bot } =
 
 Thus `R = { x | x notin x }` exists legitimately as a proper class in
 `ClassSort`, and the *theorem* `Set(R) -> Bot` has a positive constructive
-proof term (`thm_russell_not_set`), while its negation never compiles. The
-paradox is not refuted mathematically at runtime — it is **unrepresentable
-at type-check time**.
+proof term (`proofRussellClassNotSet`). Its negation is a well-formed type too;
+if the theory is consistent, no term of that type exists, so the kernel never
+accepts a proof of it.
 
 ---
 
