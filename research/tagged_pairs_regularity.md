@@ -43,8 +43,8 @@ These are machine-checked in Obelisk only. They are not formalised in any other 
 ## 4. Where it is used
 
 Families of classes, class functions, dependent sums and products
-([3.38](https://obeliskproofassistant.github.io/generated/proofs/DefSigmaModel.html),
-[3.39](https://obeliskproofassistant.github.io/generated/proofs/DefPiPredicateModel.html)) and the
+([3.38](https://obeliskproofassistant.github.io/generated/proofs/ThmSigmaModel.html),
+[3.39](https://obeliskproofassistant.github.io/generated/proofs/ThmPiPredicateModel.html)) and the
 proof that ω is a cardinal
 ([3.65](https://obeliskproofassistant.github.io/generated/proofs/ThmOmegaCardinal.html)) all use
 this pair. Short explanations of the words used here are in the
