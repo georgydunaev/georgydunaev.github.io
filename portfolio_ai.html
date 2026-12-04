@@ -436,7 +436,7 @@
 <body>
   <noscript>
     <div class="noscript-banner">
-      JavaScript is disabled. All publications, research notes (<a href="research/tagged_pairs_regularity.html">Dunaev Ordered Pairs</a>, <a href="research/formula_as_type_vs_proof_term_mk_nbg.html">Formulas-as-Types in MK/NBG</a>), and CV downloads (<a href="CV_EN.pdf">CV_EN.pdf</a>) remain accessible below.
+      JavaScript is disabled. All publications, research notes (<a href="research/tagged_pairs_regularity.html">Dunaev Ordered Pairs</a>, <a href="research/formula_as_type_vs_proof_term_mk_nbg.html">Formulas-as-Types in MK/NBG</a>, <a href="research/formula_as_type_vs_proof_term_mk_nbg.md">Markdown</a>), and CV downloads (<a href="CV_EN.pdf">CV_EN.pdf</a>) remain accessible below.
     </div>
   </noscript>
 
@@ -707,9 +707,14 @@
         </div>
 
         <!-- Math 3: Notes on the Yoneda lemma -->
-        <div class="card">
+        <div class="card publication-card" data-topics="type-systems" data-bibtex="@misc{dunaev2020yoneda, author={Dunaev, Georgy}, title={Notes on the Yoneda Lemma}, year={2020}, howpublished={GitHub repository}, url={https://github.com/georgydunaev/YONEDA}}">
           <div>
-            <span class="card-badge">Category Theory · Notes</span>
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 8px;">
+              <span class="card-badge">Category Theory · Notes</span>
+              <div>
+                <button type="button" class="btn-bibtex-copy tech-tag" data-bibtex-btn style="cursor:pointer;">Copy BibTeX</button>
+              </div>
+            </div>
             <h3 class="card-title"><a href="https://github.com/georgydunaev/YONEDA" target="_blank" style="color: inherit; text-decoration: none;">Notes on the Yoneda Lemma (2020)</a></h3>
             <p class="card-desc">
               Short notes in LaTeX on the Yoneda embedding lemma, with set-theoretic preliminaries in Isabelle/ZF.

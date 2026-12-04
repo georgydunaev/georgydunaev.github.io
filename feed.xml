@@ -13,7 +13,7 @@
       <link>https://georgydunaev.github.io#publications</link>
       <guid>https://georgydunaev.github.io#afp-recursion-zf</guid>
       <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
-      <description>Peer-reviewed formalization published in the Archive of Formal Proofs detailing transfinite recursion using Dunaev tagged pairs.</description>
+      <description>Formalization published in the Archive of Formal Proofs: the recursion theorem for the natural numbers in Isabelle/ZF, with addition as an application.</description>
     </item>
 
     <item>
