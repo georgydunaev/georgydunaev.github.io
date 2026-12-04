@@ -39,7 +39,7 @@ class TestPortfolioIntegrity(unittest.TestCase):
         index_html = REPO_DIR / "index.html"
         self.assertTrue(index_html.exists(), "index.html must exist")
         content = index_html.read_text(encoding="utf-8")
-        self.assertIn("generated/manual.html", content, "index.html must link to Obelisk ML-Generated Manual")
+        self.assertIn("generated/mktd1_entries.html", content, "index.html must link to the list of all MKTD1 entries (renamed from manual.html on 2026-12-04)")
 
     def test_portal_switch_parity(self):
         index_html = REPO_DIR / "index.html"

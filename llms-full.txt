@@ -29,7 +29,7 @@
 ## 3. Machine-Readable Resources
 
 - Person JSON-LD: `https://georgydunaev.github.io/assets/meta/person_schema.json`
-- Obelisk `MKTD1-system` Markdown Manual: `https://obeliskproofassistant.github.io/generated/manual.md`
+- All MKTD1 entries of Obelisk (Markdown): `https://obeliskproofassistant.github.io/generated/mktd1_entries.md`
 - Obelisk `MKTD2-system` Markdown Library: `https://obeliskproofassistant.github.io/generated/nbg_library.md`
 - Obelisk `MKTD1-system` JSON Database: `https://obeliskproofassistant.github.io/generated/theory_db.json`
 - Obelisk `MKTD2-system` JSON Database: `https://obeliskproofassistant.github.io/generated/nbg_library.json`
