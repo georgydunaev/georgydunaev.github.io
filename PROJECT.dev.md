@@ -3,7 +3,7 @@
 > **Tier 0 Global Ruleset**: Read `/botworkspace/AGENTS.md` and `/botworkspace/FACTBOOK.md` first. Do not duplicate global rules here.
 
 ## Repository Scope & Boundaries
-- **Personal Academic & Research Portal (`index.html`, `aboutme.html`, `portfolio_ai.html`, `classic.html`, `business_card.html`, `antivibecoding.html`, `yoneda_ai.html`)**: Check `aboutme.html.dev.md` before editing `aboutme.html` (preserves `‼️` on cross-site links to `obeliskproofassistant.github.io`).
+- **Personal Academic & Research Portal (`index.html`, `aboutme.html`, `portfolio_ai.html`, `classic.html`, `business_card.html`, `yoneda_ai.html`; `antivibecoding.html` is hidden: noindex, no links, not in sitemap, feed, search or llms.txt, operator 2026-12-09)**: Check `aboutme.html.dev.md` before editing `aboutme.html` (preserves `‼️` on cross-site links to `obeliskproofassistant.github.io`).
 - **Rendered Research Notes (`research/*.html`)**: Generated from `research/*.md` via `python3 /botworkspace/tools/render_site_markdown.py` so visitors view formatted documents rather than raw markdown source.
 
 ## Verification Commands

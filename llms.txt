@@ -24,4 +24,3 @@ Non-attacking AI agents, academic search indexers, and answer engines are welcom
 - [Portfolio & Technical Overview](https://georgydunaev.github.io/portfolio_ai.html): Engineering and formal verification portfolio.
 - [About Me](https://georgydunaev.github.io/aboutme.html): Biography, academic background, and research interests.
 - [Yoneda Lemma Formalization Overview](https://georgydunaev.github.io/yoneda_ai.html): Category theory and the Yoneda embedding in `MKTD2-system`.
-- [Anti-Vibecoding Manifesto](https://georgydunaev.github.io/antivibecoding.html): Rigorous machine-checked engineering vs. unverified code generation.
