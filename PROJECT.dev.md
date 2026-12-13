@@ -8,6 +8,6 @@
 
 ## Verification Commands
 ```bash
-python3 /hostramdisk/georgydunaev.github.io/tools/check_html_links.py
-python3 /hostramdisk/georgydunaev.github.io/tools/validate_html5.py
+python3 /botworkspace/georgydunaev.github.io/tools/check_html_links.py
+python3 /botworkspace/georgydunaev.github.io/tools/validate_html5.py
 ```
