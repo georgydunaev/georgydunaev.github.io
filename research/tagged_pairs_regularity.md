@@ -47,4 +47,4 @@ Families of classes, class functions, dependent sums and products
 proof that ω is a cardinal
 ([thm_omega_cardinal](https://obeliskproofassistant.github.io/MKTD1/theorems/thm_omega_cardinal.html)) all use
 this pair. Short explanations of the words used here are in the
-[Obelisk glossary](https://obeliskproofassistant.github.io/glossary/full.html#dunaev-pair).
+[Obelisk glossary](https://obeliskproofassistant.github.io/glossary/math.html#dunaev-pair).
