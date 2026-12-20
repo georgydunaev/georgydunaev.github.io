@@ -116,6 +116,5 @@ accepts a proof of it.
 ## 5. Artifacts
 
 - Kernel guide with verified theorems and rejected counter-attempts:
-  `set_theory_prover/examples/true_and_false_mk_guide.nbg`
-- Propositions-as-types export: `set_theory_prover/export/nbg_propositions_as_types.lp`
+  `set_theory_prover/examples/true_and_false_mk_guide.mktd3`
 - Related research note: [Dunaev Tagged Pairs & the Axiom of Regularity](tagged_pairs_regularity.md)
