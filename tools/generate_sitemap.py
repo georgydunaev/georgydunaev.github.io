@@ -11,7 +11,6 @@ urls = [
     "https://georgydunaev.github.io/classic.html",
     "https://georgydunaev.github.io/business_card.html",
     "https://georgydunaev.github.io/interactive_diagrams.html",
-    "https://georgydunaev.github.io/antivibecoding.html",
     "https://georgydunaev.github.io/yoneda_ai.html",
     "https://georgydunaev.github.io/hub.html",
     "https://georgydunaev.github.io/links.html",
