@@ -1,20 +1,24 @@
 #!/usr/bin/env python3
-# Acceptance verification across all Portfolio tickets
-# (baseline: 185 curated tickets; the set only grows over time, so we guard
-# against deletions with a floor rather than a brittle exact count).
-# Update note: refreshed by 'mistral/codestral-latest' (Capability Tier 1)
-# while verifying [Curated] Ticket 001.
+"""Check that every file named as the deliverable of a [COMPLETED] ticket exists.
+
+It does not check that the file does what the ticket says.
+"""
+import re
 import sys
 from pathlib import Path
 
-MIN_EXPECTED_TICKETS = 185
-
-pdir = Path(__file__).resolve().parent.parent
-tickets = sorted((pdir / "tickets").glob("*.md"))
-assert len(tickets) >= MIN_EXPECTED_TICKETS, (
-    f"Expected at least {MIN_EXPECTED_TICKETS} tickets, found {len(tickets)} "
-    "(ticket files may have been accidentally deleted)"
-)
-empty = [t.name for t in tickets if t.stat().st_size == 0]
-assert not empty, f"Empty ticket files detected: {empty}"
-print(f"[ACCEPTANCE PASS] Portfolio project has all {len(tickets)} verified tickets.")
+ROOT = Path(__file__).resolve().parent.parent
+missing = []
+for ticket in sorted((ROOT / "tickets").glob("*.md")):
+    text = ticket.read_text(encoding="utf-8")
+    if "[COMPLETED]" not in text:
+        continue
+    for line in re.findall(r"Target Deliverables?:\*\* (.*)", text):
+        for name in re.findall(r"`([^`]+)`", line):
+            # A path may start with the name of another repository of the workspace.
+            if not (ROOT / name).exists() and not (ROOT.parent / name).exists():
+                missing.append(f"{ticket.name}: {name}")
+if missing:
+    print("Completed tickets whose file does not exist:", *missing, sep="\n  ")
+    sys.exit(1)
+print("Every completed ticket names an existing file.")

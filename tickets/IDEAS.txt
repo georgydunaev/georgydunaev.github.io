@@ -1,0 +1,230 @@
+Ideas for georgydunaev.github.io. None is finished as its ticket described it; parts may exist in other files.
+The list is no decision to do them.
+A finished item leaves the list.
+
+SEO & Metadata
+- ScholarlyArticle Metadata for AFP Publication
+- OpenGraph Social Cards Meta Tags
+- Twitter / X Card Meta Tags
+- Dublin Core Metadata Tags
+- SEO Keyword Optimization Audit
+- HTML5 Semantics Refactoring
+- Structured Breadcrumb Schema
+- OpenGraph and Twitter Cards Rich Social Meta Tags
+
+UX & Themes
+- Smooth Scroll Navigation
+- Scroll-to-Top Floating Button
+- Responsive Mobile Navigation Drawer
+- Keyboard Shortcut Help Modal
+- Reading Progress Bar
+- Breadcrumb Trail Navigation
+- Skip to Content Link
+- CSS Print Stylesheet
+- Fluid Typography & Viewport Units
+- Custom Scrollbar Styling
+- Interactive Tooltip Component
+- Page Loading Skeleton Screens
+
+Interactive Features
+- Interactive Skills Filter
+- Live Publication Search
+- Interactive Project Cards
+- Interactive Timeline Filter
+- Embedded PDF Viewer Modal
+- Email Obfuscator & Mailto Copier
+- Web3Forms AJAX Contact Submission
+- Honeypot Anti-Spam Field
+- Interactive 3D Business Card Embed
+- Language Switcher (EN / DE)
+- GitHub Live Stats Badge Component
+- Download Counter & Analytics Hook
+- Quick Reference Cheat Sheet Modal
+- Interactive Code Snippet Runner / Viewer
+
+Math & Scientific Typesetting
+- KaTeX Integration for Formula Rendering
+- Interactive Formula Explainer
+- Yoneda Lemma Mathematical Summary
+- Gödel Incompleteness & Löb Theorem Summary
+- MathJax Fallback Mechanism
+- Copy Formula as LaTeX Button
+- SVG Commutative Diagrams
+- MathML Accessibility Fallback
+- Typography of Mathematical Variables
+- Mathematical Glossary Component
+- Formal Proof Step Visualizer
+- Formula Rendering Unit Test
+
+Accessibility & WCAG
+- WCAG AAA Color Contrast Compliance
+- Focus Visible Indicators
+- ARIA Landmarks Architecture
+- Accessible Form Labels and Error States
+- Reduced Motion Media Query
+- Alt Text Audit for Images and Figures
+- Screen Reader Live Regions
+- Keyboard Tab Index Audit
+- High Contrast Mode Support
+- Font Resizing Tolerance
+- Touch Target Size Compliance
+- Semantic Heading Hierarchy Check
+- Screen Reader Navigation Testing
+- Accessible Modal Trapping
+- Automated Accessibility Test Suite (pa11y / axe)
+
+Performance & PWA
+- Cache Storage Policy
+- Critical CSS Inlining
+- Font Preloading & Font-Display Swap
+- Image WebP Optimization
+- Asset Minifier (HTML, CSS, JS)
+- Lighthouse Performance Benchmark
+- Gzip / Brotli Pre-compression
+- Zero Dependency Footprint Audit
+- Browser Compatibility Polyfills
+- Bandwidth Saver Mode
+- Bundle Size Budget Enforcer
+
+Security & Verification
+- Content Security Policy (CSP) Directives
+- Referrer-Policy & Permissions-Policy
+- Subresource Integrity (SRI) Hasher
+- Cross-Site Scripting (XSS) Prevention Test
+- Continuous Integration Workflow
+- Automated Portfolio Health Checker
+- Portfolio Release Packaging Script
+
+Performance
+- Dynamic Fast KaTeX Math Rendering Fallback Engine
+- Typography & Google Fonts Local Subsetting for Ultra-Fast FCP
+- Automated Google Lighthouse Performance & SEO Audit Runner
+- Responsive MathJax / KaTeX server-side rendering benchmark
+- Web performance audit: zero blocking JavaScript and 100 PageSpeed
+- Static asset compression using Brotli and Gzip
+
+UX
+- One-Click BibTeX Citation Generator and Copy Tool
+- Estimated Reading Time and Article Progress Bar
+- Floating Back-to-Top Button with Smooth Scroll
+- Code Syntax Highlighter with One-Click Copy
+- Automatic Sticky Table of Contents Generator
+- In-Browser Responsive PDF Preview Modal
+
+Accessibility
+- WCAG 2.1 AA Accessibility Audit and Screen Reader Support
+- Accessible high-contrast color scheme for mathematical symbols
+- Semantic HTML5 landmark audit for screen reader accessibility (WCAG AAA)
+
+Research
+- Interactive Visual Guide to the Yoneda Lemma
+- Dunaev Tagged Pairs Interactive Monograph
+- Isabelle/ZF Recursion Theorem Proof Walkthrough
+- Gödel Incompleteness & Fixed-Point Theorem Visualizer
+- Comparative Axiom Matrix: ZFC vs Morse-Kelley vs NBG
+- Global KaTeX / MathJax TeX Macro Definition Suite
+- Yoneda lemma and presheaf category theory interactive mechanization
+- Gödel incompleteness interactive explainer and Löb theorem guide
+- Cardinal arithmetic and Cantor continuum hypothesis notes
+- Category theory adjunctions and monads educational walkthrough
+
+Styling
+- High-Fidelity CSS Print Stylesheet for Papers and CV
+
+Privacy
+- Cryptographic Anti-Spam Contact Form with Mailto Fallback
+- 100% Privacy-Preserving Zero-Cookie Analytics Module
+- Comprehensive Zero-Telemetry and Third-Party Tracker Audit
+- Zero third-party telemetry and privacy-preserving visitor counter
+
+Pages
+- Dedicated Talks, Presentations & Seminars Showcase
+- Teaching Philosophy, Logic Mentorship & Student Reviews
+- Interactive Software Projects Showcase Grid
+- Custom 404 Error Page with Smart URL Suggestions
+
+Blog Engine
+- Lightweight Client-Side Markdown Blog Engine
+
+SEO
+- Schema.org BreadcrumbList Microdata Generator
+- Automated XML Sitemap and Robots.txt Synchronization
+- Schema.org ScholarlyArticle metadata enrichment across research pages
+
+Visualizations
+- Interactive Research Roadmap & Vision Timeline
+
+PWA
+- Automated Service Worker Cache Invalidation & Versioning
+
+Widgets
+- GitHub Repository Live Stats Widget (Obelisk & Repos)
+
+Education
+- Interactive Mathematical Logic Flashcard Quiz
+
+Security
+- Content-Security-Policy & Security Headers Verifier
+- Subresource Integrity (SRI) Hash Enforcement
+- Security headers: Strict-Transport-Security, Content-Security-Policy
+
+Internationalization
+- German Research Abstracts and Monograph Summaries
+- French Research Abstracts and Monograph Summaries
+
+Web Security
+- Strict Content-Security-Policy (CSP) and HSTS Enforcer
+- Strict Referrer-Policy and Permissions-Policy Configuration
+
+OpSec
+- Cryptographic Client-Side Email Scraper Defense
+
+UI
+- Client-side interactive BibTeX viewer and clipboard copy widget
+- Client-side mathematical glossary and symbol lookup tool
+- Peer-reviewed publication abstract carousel on homepage
+- Academic conference presentation slide viewer embed
+
+Badges
+- Archive of Formal Proofs (AFP) recursion theorem citation badge
+
+Visuals
+- Interactive category theory commutative diagram generator in SVG
+- Sequent calculus proof tree visualizer in DOM/SVG
+- Interactive Venn and Euler diagram renderer for set operations
+
+Social
+- Open Graph and Twitter Card social preview images for math articles
+
+Mobile
+- Mobile touch gestures for interactive commutative diagrams
+
+Validation
+- LaTeX to HTML mathematical notation converter verification
+
+Educational
+- Interactive truth table generator for propositional logic
+- Transfinite ordinal arithmetic interactive calculator
+- Curry-Howard isomorphism interactive type checker demo
+
+Foundations
+- Zermelo-Fraenkel axiom suite comparison table
+- Intuitionistic logic vs classical logic comparative analysis
+
+CI
+- Automated broken link and citation validator in CI
+
+i18n
+- Multi-language switcher for English and German research summaries
+
+Packaging
+- Research archive download bundle (.tar.gz and .zip) generator
+
+Syndication
+- RSS feed autodiscovery tag and Atom validation
+
+Typography
+- Mathematical font rendering optimization (STIX Two Math / Latin Modern)
+
+Academic
+- Citations export in APA, BibTeX, Chicago, and MLA formats
