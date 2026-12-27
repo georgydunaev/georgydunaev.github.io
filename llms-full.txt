@@ -19,9 +19,9 @@
 
 ## 2. Core Research & Engineering Contributions
 
-### Obelisk Proof Assistant (NBGT, MKTD1, MKTD2 and MKTD3)
-- **Three formal systems for one class theory, and a minimal fourth.** Obelisk's subject is MKTD: Morse–Kelley class theory with Tarski's axiom of universes and Dunaev pairs as ordered pairs. It is developed in the separate formal systems MKTD1, MKTD2 and MKTD3, checked by programs written in Standard ML (Poly/ML):
-  - **`MKTD1-system`** (`MKTD1-framework` / `MKTD1-theory`): a classical sequent calculus whose language can quote its own formulas. Its library includes the kernel-checked theorem that every Tarski universe $U$ satisfies $U = V_{U \cap \mathrm{On}}$ (`thm_universe_eq_von_neumann_stage_inter_on`).
+### Obelisk Proof Assistant (NBGT, MKTD1A, MKTD2 and MKTD3)
+- **Three formal systems for one class theory, and a minimal fourth.** Obelisk's subject is MKTD: Morse–Kelley class theory with Tarski's axiom of universes and Dunaev pairs as ordered pairs. It is developed in the separate formal systems MKTD1A, MKTD2 and MKTD3, checked by programs written in Standard ML (Poly/ML):
+  - **`MKTD1A-system`** (`MKTD1A-framework` / `MKTD1A-theory`): a classical sequent calculus whose language can quote its own formulas. Its library includes the kernel-checked theorem that every Tarski universe $U$ satisfies $U = V_{U \cap \mathrm{On}}$ (`thm_universe_eq_von_neumann_stage_inter_on`).
   - **`MKTD2-system`**: the part of MKTD3 in which every type is a predicate on classes.
   - **`MKTD3-system`** (`MKTD3-framework` / `MKTD3-theory`; called MKTD2 until 2026-12-09): a classical dependent type theory (propositions as types) with a library of type-checked theorems.
   - **NBGT**: a minimal proof checker for finitely axiomatised NBG class theory with Tarski's axiom; its development is frozen.
@@ -31,8 +31,8 @@
 ## 3. Machine-Readable Resources
 
 - Person JSON-LD: `https://georgydunaev.github.io/assets/meta/person_schema.json`
-- All MKTD1 entries of Obelisk (Markdown): `https://obeliskproofassistant.github.io/generated/MKTD1_entries.md`
+- All MKTD1A entries of Obelisk (Markdown): `https://obeliskproofassistant.github.io/generated/MKTD1A_entries.md`
 - Obelisk `MKTD3-system` Markdown Library: `https://obeliskproofassistant.github.io/generated/MKTD3_library.md`
-- Obelisk `MKTD1-system` JSON Database: `https://obeliskproofassistant.github.io/generated/theory_db.json`
+- Obelisk `MKTD1A-system` JSON Database: `https://obeliskproofassistant.github.io/generated/theory_db.json`
 - Obelisk `MKTD3-system` JSON Database: `https://obeliskproofassistant.github.io/generated/MKTD3_library.json`
 - Monograph PDF: `https://obeliskproofassistant.github.io/foundations.pdf`

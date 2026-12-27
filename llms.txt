@@ -1,6 +1,6 @@
 # Georgy Dunaev — Software Engineer & Formal Verification Specialist
 
-> Personal academic and engineering homepage of Georgy Dunaev (`https://georgydunaev.github.io`), Software Engineer and Formal Verification Specialist, creator of the Obelisk Proof Assistant (NBGT, MKTD1, MKTD2 and MKTD3), and researcher in mathematical logic, Morse-Kelley / NBG class theory, dependent type theory, and verified software systems.
+> Personal academic and engineering homepage of Georgy Dunaev (`https://georgydunaev.github.io`), Software Engineer and Formal Verification Specialist, creator of the Obelisk Proof Assistant (NBGT, MKTD1A, MKTD2 and MKTD3), and researcher in mathematical logic, Morse-Kelley / NBG class theory, dependent type theory, and verified software systems.
 
 Non-attacking AI agents, academic search indexers, and answer engines are welcomed. For direct, zero-HTML-noise context, inspect `/llms-full.txt`, `/assets/meta/person_schema.json`, and the Markdown endpoints on the companion Obelisk Proof Assistant portal.
 
@@ -13,10 +13,10 @@ Non-attacking AI agents, academic search indexers, and answer engines are welcom
 
 ## Obelisk Proof Assistant & Mathematical Foundations
 
-- [Obelisk Proof Assistant Portal](https://obeliskproofassistant.github.io/): Main portal for `MKTD1-system` (a classical sequent calculus) `MKTD2-system` and `MKTD3-system` (classical dependent type theories), and the minimal checker NBGT.
+- [Obelisk Proof Assistant Portal](https://obeliskproofassistant.github.io/): Main portal for `MKTD1A-system` (a classical sequent calculus) `MKTD2-system` and `MKTD3-system` (classical dependent type theories), and the minimal checker NBGT.
 - [Obelisk LLMs Index (`llms.txt`)](https://obeliskproofassistant.github.io/llms.txt): Agent-first Markdown and JSON endpoints for Obelisk Proof Assistant.
-- [Foundations of Mathematics and the Obelisk Proof Assistant (PDF)](https://obeliskproofassistant.github.io/foundations.pdf): Comprehensive monograph on `MKTD1-framework`, `MKTD3-framework`, Dunaev Tagged Ordered Pairs, and Grothendieck-Tarski universes.
-- [All MKTD1 entries (Markdown)](https://obeliskproofassistant.github.io/generated/MKTD1_entries.md): Markdown export of all `MKTD1-system` entries.
+- [Foundations of Mathematics and the Obelisk Proof Assistant (PDF)](https://obeliskproofassistant.github.io/foundations.pdf): Comprehensive monograph on `MKTD1A-framework`, `MKTD3-framework`, Dunaev Tagged Ordered Pairs, and Grothendieck-Tarski universes.
+- [All MKTD1A entries (Markdown)](https://obeliskproofassistant.github.io/generated/MKTD1A_entries.md): Markdown export of all `MKTD1A-system` entries.
 - [MKTD3-system Theorem Library (Markdown)](https://obeliskproofassistant.github.io/generated/MKTD3_library.md): Markdown export of the `MKTD3-system` library.
 
 ## Portfolio & Interactive Pages
