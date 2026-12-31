@@ -52,6 +52,8 @@
     }
     svg.interactive-svg {
       display: block;
+      max-width: 100%;
+      height: auto;
       margin: 16px auto;
       background: rgba(15, 23, 42, 0.6);
       border: 1px solid rgba(255, 255, 255, 0.05);
@@ -130,7 +132,7 @@
 
     <h1>Interactive Category Theory Commutative Diagrams</h1>
     <p style="color: var(--text-muted); margin-bottom: 25px;">
-      Direct manipulation of categorical structures, functorial diagrams, and natural transformations as they appear in Georgy Dunaev's notes on category theory. <strong>Drag any node</strong> to observe topological preservation, or <strong>click a path button</strong> to verify commutativity.
+      Two commutative diagrams from my notes on category theory. <strong>Drag a node</strong> to move it, or <strong>click a button</strong> to highlight a path. The page illustrates the statements and does not prove them.
     </p>
 
     <!-- Diagram 1: Yoneda Lemma Naturality -->
@@ -141,7 +143,7 @@
       </p>
 
       <div class="diagram-controls">
-        <button class="diag-btn active" onclick="highlightYoneda('both')">Verify Commutativity (All Paths)</button>
+        <button class="diag-btn active" onclick="highlightYoneda('both')">Show both paths</button>
         <button class="diag-btn" onclick="highlightYoneda('path1')">Trace Upper Path: α_B ∘ (f ∘ -)</button>
         <button class="diag-btn" onclick="highlightYoneda('path2')">Trace Lower Path: F(f) ∘ α_A</button>
         <button class="diag-btn" onclick="resetYoneda()">Reset Positions</button>
@@ -180,7 +182,7 @@
       </p>
 
       <div class="diagram-controls">
-        <button class="diag-btn active" onclick="highlightFunctor('both')">Verify Commutativity</button>
+        <button class="diag-btn active" onclick="highlightFunctor('both')">Show both paths</button>
         <button class="diag-btn" onclick="highlightFunctor('composed')">Direct Arrow: F(g ∘ f)</button>
         <button class="diag-btn" onclick="highlightFunctor('factor')">Factored Path: F(g) ∘ F(f)</button>
         <button class="diag-btn" onclick="resetFunctor()">Reset Positions</button>
@@ -193,7 +195,7 @@
 
       <div class="status-panel" id="functor-status">
         <strong>Functor Axiom:</strong> <span class="status-highlight">F(g ∘ f) = F(g) ∘ F(f)</span> with <span class="status-highlight">F(id_A) = id_{F(A)}</span><br>
-        <em>Verification:</em> Preserves identity and composition laws under the Curry-Howard morphism mapping.
+        <em>Verification:</em> A functor preserves identities and composition by definition.
       </div>
     </div>
   </div>

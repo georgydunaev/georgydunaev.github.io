@@ -5,23 +5,23 @@
     <link>https://georgydunaev.github.io</link>
     <description>Formal verification, interactive theorem proving, set-theoretic foundations, and category theory.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 24 Oct 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://georgydunaev.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
       <title>Recursion Theorem in ZF Formalized in Isabelle/ZF</title>
-      <link>https://georgydunaev.github.io#publications</link>
+      <link>https://www.isa-afp.org/entries/Recursion-Addition.html</link>
       <guid>https://georgydunaev.github.io#afp-recursion-zf</guid>
-      <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 01 May 2020 00:00:00 GMT</pubDate>
       <description>Formalization published in the Archive of Formal Proofs: the recursion theorem for the natural numbers in Isabelle/ZF, with addition as an application.</description>
     </item>
 
     <item>
-      <title>The Obelisk Proof Assistant Architecture and Morse-Kelley Class Theory</title>
-      <link>https://obeliskproofassistant.github.io</link>
-      <guid>https://obeliskproofassistant.github.io#architecture</guid>
-      <pubDate>Thu, 15 Aug 2024 00:00:00 GMT</pubDate>
-      <description>Design of a standalone theorem prover kernel in Standard ML with verified Gentzen sequent calculus and de Bruijn indices.</description>
+      <title>Obelisk: six proof checkers, each with a proof that it is correct</title>
+      <link>https://georgydunaev.github.io/#work</link>
+      <guid>https://georgydunaev.github.io/#six-checkers</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The checkers of six logics are written as theory files, and Obelisk has checked for each that every formula it reports as proved has a proof by the rules of the logic.</description>
     </item>
   </channel>
 </rss>

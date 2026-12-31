@@ -340,6 +340,10 @@
       border-color: #64748b;
     }
 
+    /* The card has a fixed size, so a narrow screen shows it smaller. */
+    @media screen and (max-width: 460px) {
+      .card-scene { zoom: .8; }
+    }
     @media print {
       body {
         background: white;
@@ -427,12 +431,12 @@
       <div class="card-face card-back">
         <div class="back-brand">
           <div class="back-logo">Obelisk Proof Assistant</div>
-          <div class="back-tagline">Rigorous Mathematical Foundations · Zero Implicit Computation</div>
+          <div class="back-tagline">Proofs written as text files, checked by a small trusted program</div>
         </div>
 
         <div class="back-tech">
           OCaml · Standard ML · Rocq · Isabelle · Lean 4 · C++<br>
-          <span style="color:#94a3b8; font-size:0.62rem;">Interactive Theorem Proving · High-Assurance Systems · Compilers</span>
+          <span style="color:#94a3b8; font-size:0.62rem;">Interactive Theorem Proving · Compilers</span>
         </div>
 
         <div class="back-qrs">
@@ -454,14 +458,14 @@
   </div>
 
   <div class="hint">
-    <span>Click or tap card to flip front / back</span>
+    <span>Click or tap the card to turn it over</span>
   </div>
 
   <div class="actions" style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;">
-    <a href="business_card.pdf" class="btn btn-primary" download>Download Dual-QR PDF (Print-Ready)</a>
-    <a href="business_card_classic.pdf" class="btn btn-outline" download>Classic Edition PDF</a>
-    <a href="https://georgydunaev.github.io/links.html" target="_blank" class="btn btn-outline">View Digital Hub Page</a>
-    <button class="btn btn-outline" onclick="window.print()">Print Card</button>
+    <a href="business_card.pdf" class="btn btn-primary" download>Card as PDF, with two QR codes</a>
+    <a href="business_card_classic.pdf" class="btn btn-outline" download>Card as PDF, without QR codes</a>
+    <a href="https://georgydunaev.github.io/links.html" target="_blank" class="btn btn-outline">All links</a>
+    <button class="btn btn-outline" onclick="window.print()">Print</button>
   </div>
 
 </body>

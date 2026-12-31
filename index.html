@@ -15,10 +15,10 @@
   <link rel="alternate" type="text/markdown" title="Georgy Dunaev LLMs Index (llms.txt)" href="https://georgydunaev.github.io/llms.txt">
   <link rel="alternate" type="text/markdown" title="Georgy Dunaev Full Agent Context (llms-full.txt)" href="https://georgydunaev.github.io/llms-full.txt">
   <link rel="alternate" type="application/ld+json" title="Georgy Dunaev Schema.org Person Record" href="https://georgydunaev.github.io/assets/meta/person_schema.json">
-  <link rel="icon" type="image/svg+xml" href="myfavicon.svg" />
+  <!-- [WHY] The SVG icon has 1.7 MB, which every visitor would load; this one has 17 KB. -->
+  <link rel="icon" type="image/png" sizes="96x96" href="myfavicon-96x96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
-  <link rel="icon" type="image/x-icon" href="images/myfavicon.ico">
   <!-- The same data as assets/meta/person_schema.json; tests/test_person_schema.py compares them. -->
   <script type="application/ld+json">
 {
@@ -111,6 +111,8 @@
     .feature { background: var(--soft); border-radius: 12px; padding: 2rem; }
     .feature h3 { font-size: 1.45rem; margin-bottom: .6rem; }
     .feature ul.plain { margin-top: 1rem; }
+    .feature p.sample { margin-top: 1.25rem; }
+    .feature pre { background: var(--bg); }
     .links { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: 1.25rem; }
     .statement { margin-top: 2.5rem; }
     .statement h3 { margin-bottom: .5rem; }
@@ -211,11 +213,17 @@
           <li>Theory files can contain programs. The compiler for them is written in its own language and reproduces itself, also
             when it is compiled by <a href="https://github.com/georgydunaev/set_theory_prover/blob/main/program/experiments/cakeml/cakeml.dev.md">CakeML</a>, a compiler that is itself proved correct.</li>
         </ul>
+        <p class="sample">This is a complete theorem with its proof. The statement stands after the colon, the proof after <code>:=</code>.</p>
+<pre># n + 0 = n; the library proves it by induction
+Thm add_zero : (Pi (n : Nat) -&gt; (Id Nat (plus n 0) n))
+  := (fn (n : Nat) =&gt; (plus_zero n)) ;</pre>
         <div class="links">
           <a href="https://obeliskproofassistant.github.io">Website</a>
           <a href="https://github.com/georgydunaev/set_theory_prover">Source code</a>
           <a href="https://obeliskproofassistant.github.io/reading-a-proof/index.html">How to read a proof</a>
           <a href="https://obeliskproofassistant.github.io/tutorials/index.html">Tutorials</a>
+          <a href="https://github.com/georgydunaev/set_theory_prover/blob/main/examples/obt/first_theorems.obt">More first theorems</a>
+          <a href="https://ai4math.de/publications/the-obelisk-proof-assistant/">Listed by AI4Math Berlin-Brandenburg</a>
         </div>
       </div>
 
@@ -404,7 +412,7 @@
   <div class="wrap">
     <span>&copy; 2026 Georgy Dunaev</span>
     <a href="research/tagged_pairs_regularity.html">Note: ordered pairs of proper classes</a>
-    <a href="research/formula_as_type_vs_proof_term_mk_nbg.html">Note: formulas as types</a>
+    <a href="research/formula_as_type_vs_proof_term_mk_nbg.html">Note: formulas as types, proofs as terms</a>
     <a href="business_card.html">Business card</a>
     <span id="portal-switch-banner"><a href="classic.html">Classic page</a></span>
   </div>

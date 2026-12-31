@@ -1,5 +1,5 @@
 // Lightweight Service Worker for Portfolio Offline Support (Network-First)
-const CACHE_NAME = 'georgy-portfolio-v6';
+const CACHE_NAME = 'georgy-portfolio-v7';
 const ASSETS = [
   '/',
   '/index.html',
