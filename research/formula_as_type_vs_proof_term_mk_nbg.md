@@ -1,9 +1,8 @@
-# Formulas as Types, Proofs as Terms: Compile-Time Soundness of the Obelisk MK/NBG Kernel
+# Formulas as Types, Proofs as Terms in Obelisk
 
 **Author:** Georgy Dunaev
-**Affiliation:** University of Potsdam / Lomonosov Moscow State University
-**Mechanization:** Obelisk MK/NBG kernel (Poly/ML, LCF-style, Curry–Howard)
-**Status:** Formally Verified Architecture
+
+**System:** MKTD3, a dependent type theory for Morse–Kelley class theory in Obelisk (Standard ML). This note describes the design; it is not a proof that the checker is correct.
 
 ---
 
@@ -34,7 +33,7 @@ formula False_UnivInUniv      = { x | Top } in { x | Top };
 formula False_MembershipSym   = forall (A:Class). forall (B:Class). A in B -> B in A;
 ```
 
-`formula <Name> = <Formula>;` introduces a type in `NBGCompiler.Type`.
+`formula <Name> = <Formula>;` introduces a type in `ProofExpressions.Type`.
 Mathematical falsity corresponds to type emptiness (isomorphism with
 `Bot`), not to ill-formedness. Importantly, formula *definitions* are not
 proofs: a rejected kernel error makes this explicit —
@@ -46,7 +45,7 @@ theorem bad_1 : Set({ x | x in x -> Bot }) = False_RussellIsSet;
 
 ### 2.2 Proofs are Terms
 
-A proof is an explicit term in `NBGCompiler.Expr` built from a *closed set* of
+A proof is an explicit term in `ProofExpressions.Expr` built from a *closed set* of
 primitive inference rules and axiom constructors — `compr`, `fn`/`Lam`, `tapp`,
 `pack`/`unpack`, `fst`/`snd`, `inl`/`inr`/`case`, `abort`, `refl`/`sym`/`trans`,
 `heredity`, `dunaev_proj`:
@@ -117,4 +116,4 @@ accepts a proof of it.
 
 - Kernel guide with verified theorems and rejected counter-attempts:
   `set_theory_prover/examples/true_and_false_mk_guide.mktd3`
-- Related research note: [Dunaev Tagged Pairs & the Axiom of Regularity](tagged_pairs_regularity.md)
+- Related research note: [Dunaev ordered pairs](tagged_pairs_regularity.md)

@@ -32,7 +32,6 @@
 
 - Person JSON-LD: `https://georgydunaev.github.io/assets/meta/person_schema.json`
 - All MKTD1A entries of Obelisk (Markdown): `https://obeliskproofassistant.github.io/generated/MKTD1A_entries.md`
-- Obelisk `MKTD3-system` Markdown Library: `https://obeliskproofassistant.github.io/generated/MKTD3_library.md`
 - Obelisk `MKTD1A-system` JSON Database: `https://obeliskproofassistant.github.io/generated/theory_db.json`
 - Obelisk `MKTD3-system` JSON Database: `https://obeliskproofassistant.github.io/generated/MKTD3_library.json`
 - Monograph PDF: `https://obeliskproofassistant.github.io/foundations.pdf`
