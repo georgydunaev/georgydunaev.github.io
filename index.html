@@ -1,95 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Georgy Dunaev | Personal Page</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Georgy Dunaev — Software Engineer and Formal Verification Specialist. Creator of the Obelisk Proof Assistant (NBGT, MKTD1A, MKTD2 and MKTD3) in Morse-Kelley and NBG class theory.">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://georgydunaev.github.io/">
-    <link rel="alternate" type="text/markdown" title="Georgy Dunaev LLMs Index (llms.txt)" href="https://georgydunaev.github.io/llms.txt">
-    <link rel="alternate" type="text/markdown" title="Georgy Dunaev Full Agent Context (llms-full.txt)" href="https://georgydunaev.github.io/llms-full.txt">
-    <link rel="alternate" type="application/ld+json" title="Georgy Dunaev Schema.org Person Record" href="https://georgydunaev.github.io/assets/meta/person_schema.json">
-    <link rel="icon" type="image/png" href="myfavicon-96x96.png" sizes="96x96">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            margin: 0;
-            display: flex;
-            flex-direction: column;
-            height: 100vh;
-            overflow: hidden;
-            background: #0f172a;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        }
-        
-        #portal-switch-banner {
-            height: 40px;
-            background: #0f172a;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 16px;
-            flex-shrink: 0;
-            z-index: 10;
-        }
-
-        .portal-brand {
-            font-weight: 700;
-            font-size: 13.5px;
-            color: #f8fafc;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .portal-tag {
-            font-size: 11px;
-            color: #94a3b8;
-            background: rgba(255, 255, 255, 0.08);
-            padding: 2px 8px;
-            border-radius: 10px;
-        }
-
-        .switch-link {
-            color: #38bdf8;
-            background: rgba(56, 189, 248, 0.12);
-            border: 1px solid rgba(56, 189, 248, 0.35);
-            border-radius: 16px;
-            padding: 4px 12px;
-            font-size: 12px;
-            font-weight: 600;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            transition: all 0.2s ease;
-        }
-        .switch-link:hover {
-            background: rgba(56, 189, 248, 0.25);
-            border-color: #38bdf8;
-            box-shadow: 0 2px 10px rgba(56, 189, 248, 0.25);
-        }
-
-        iframe.completeiframe {
-            flex: 1;
-            width: 100%;
-            height: 100%;
-            border: none;
-            display: block;
-        }
-    </style>
-<link rel="icon" type="image/png" href="myfavicon-96x96.png" sizes="96x96" />
-<link rel="icon" type="image/svg+xml" href="myfavicon.svg" />
-<link rel="shortcut icon" href="myfavicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-<link rel="manifest" href="site.webmanifest" />
-<!-- Schema.org Person structured data (JSON-LD).
-     Canonical source of truth: assets/meta/person_schema.json
-     Keep this inline copy byte-identical to the canonical file;
-     tests/test_person_schema.py enforces parity. -->
-<script type="application/ld+json">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Georgy Dunaev | Formal verification and functional programming</title>
+  <meta name="description" content="Georgy Dunaev, mathematician and software engineer in Berlin / Potsdam. Author of the Obelisk proof assistant (Standard ML) and of an entry in the Archive of Formal Proofs; industry experience in OCaml, CakeML and embedded systems.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Georgy Dunaev: formal verification and functional programming">
+  <meta property="og:description" content="Author of the Obelisk proof assistant. Mathematician and software engineer, Berlin / Potsdam.">
+  <meta property="og:url" content="https://georgydunaev.github.io/">
+  <meta property="og:image" content="https://georgydunaev.github.io/images/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://georgydunaev.github.io/">
+  <link rel="alternate" type="text/markdown" title="Georgy Dunaev LLMs Index (llms.txt)" href="https://georgydunaev.github.io/llms.txt">
+  <link rel="alternate" type="text/markdown" title="Georgy Dunaev Full Agent Context (llms-full.txt)" href="https://georgydunaev.github.io/llms-full.txt">
+  <link rel="alternate" type="application/ld+json" title="Georgy Dunaev Schema.org Person Record" href="https://georgydunaev.github.io/assets/meta/person_schema.json">
+  <link rel="icon" type="image/svg+xml" href="myfavicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="icon" type="image/x-icon" href="images/myfavicon.ico">
+  <!-- The same data as assets/meta/person_schema.json; tests/test_person_schema.py compares them. -->
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
@@ -129,46 +60,356 @@
   ]
 }
 </script>
-</head>
-<body class="indexbody">
+  <!-- Fonts of the visitor's system: nothing is loaded from other servers. -->
+  <style>
+    :root {
+      --bg: #ffffff; --soft: #f4f6f8; --text: #1b2430; --muted: #55606e; --line: #dbe0e6;
+      --accent: #0b5c8a; --on-accent: #ffffff;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    }
+    [data-theme="dark"] {
+      --bg: #12171d; --soft: #1b222b; --text: #e6eaef; --muted: #a3aebb; --line: #2e3843;
+      --accent: #7cc4ec; --on-accent: #0d1a24;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+    body { background: var(--bg); color: var(--text); font: 1.0625rem/1.6 var(--sans); }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem; }
 
-    <header id="portal-switch-banner">
-        <div class="portal-brand">
-            <span>Georgy Dunaev</span>
-            <span class="portal-tag">Classic (Author)</span>
+    header.top { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+    .top .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 3.75rem; }
+    .top .name { font-weight: 700; color: var(--text); text-decoration: none; white-space: nowrap; }
+    .nav-links { display: flex; gap: 1.25rem; list-style: none; margin-left: auto; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: .95rem; padding: .5rem 0; }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-links a.active { color: var(--accent); }
+    .top button { background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 6px; padding: .4rem .7rem; font: inherit; font-size: .875rem; cursor: pointer; }
+
+    .hero { display: grid; grid-template-columns: 1fr 13rem; gap: 3.5rem; align-items: center; padding-top: 4rem; padding-bottom: 3.5rem; }
+    .hero .who { font-size: 1.0625rem; color: var(--muted); margin-bottom: .75rem; }
+    h1 { font-size: 2.6rem; line-height: 1.15; letter-spacing: -.022em; text-wrap: balance; margin-bottom: 1.1rem; }
+    .hero p.lead { font-size: 1.175rem; max-width: 38rem; }
+    .hero img { width: 100%; height: auto; border-radius: 10px; display: block; }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+    .btn { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1.15rem; border-radius: 7px; border: 1px solid var(--line); color: var(--text); background: none; text-decoration: none; font: inherit; font-size: 1rem; font-weight: 600; cursor: pointer; }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn.main { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+    .btn.main:hover { filter: brightness(1.1); color: var(--on-accent); }
+
+    section { padding: 3.25rem 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 1.7rem; letter-spacing: -.015em; line-height: 1.25; margin-bottom: 1.5rem; }
+    h3 { font-size: 1.2rem; line-height: 1.35; }
+    .muted { color: var(--muted); }
+    .prose p { max-width: 42rem; }
+    .prose p + p, .prose p + ul, .prose ul + p { margin-top: .9rem; }
+    ul.plain { padding-left: 1.2rem; max-width: 42rem; }
+    ul.plain li + li { margin-top: .4rem; }
+
+    .feature { background: var(--soft); border-radius: 12px; padding: 2rem; }
+    .feature h3 { font-size: 1.45rem; margin-bottom: .6rem; }
+    .feature ul.plain { margin-top: 1rem; }
+    .links { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: 1.25rem; }
+    .statement { margin-top: 2.5rem; }
+    .statement h3 { margin-bottom: .5rem; }
+    pre { background: var(--soft); border-radius: 8px; padding: 1rem 1.15rem; margin: 1rem 0; font: .95rem/1.55 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+    .others { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 2.75rem; }
+    .others h3 { margin-bottom: .4rem; }
+
+    .job { display: grid; grid-template-columns: 11rem 1fr; gap: 1.5rem; }
+    .job + .job { margin-top: 1.9rem; }
+    .job .when { color: var(--muted); font-size: 1rem; padding-top: .15rem; }
+    .job .where { color: var(--muted); margin-bottom: .4rem; }
+    h2.next { margin-top: 3rem; }
+
+    dl.skills { display: grid; grid-template-columns: 11rem 1fr; gap: .9rem 1.5rem; }
+    dl.skills dt { font-weight: 600; }
+    dl.skills dd { max-width: 42rem; }
+
+    .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+    .contact ul { list-style: none; margin-top: 1.25rem; }
+    .contact li + li { margin-top: .5rem; }
+    label { display: block; font-size: 1rem; font-weight: 600; margin-bottom: .3rem; }
+    input, textarea { width: 100%; font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--muted); border-radius: 7px; padding: .6rem .75rem; margin-bottom: 1rem; }
+    footer { border-top: 1px solid var(--line); padding: 1.75rem 0 2.5rem; color: var(--muted); font-size: 1rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; }
+
+    @media (max-width: 760px) {
+      .nav-links { display: none; }
+      .top button { margin-left: auto; }
+      .hero { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 2rem; padding-bottom: 2.5rem; }
+      .hero figure { order: -1; width: 7rem; }
+      h1 { font-size: 1.95rem; }
+      .hero p.lead { font-size: 1.0625rem; }
+      section { padding: 2.5rem 0; }
+      .feature { padding: 1.35rem; }
+      .others, .contact { grid-template-columns: 1fr; gap: 2rem; }
+      .job, dl.skills { grid-template-columns: 1fr; gap: .15rem; }
+      dl.skills dd { margin-bottom: .9rem; }
+    }
+    @media print { header.top, form, .actions { display: none; } section { padding: 1.25rem 0; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+  <script src="js/theme_toggle.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <nav class="wrap" aria-label="Sections of this page">
+    <a class="name" href="#">Georgy Dunaev</a>
+    <ul class="nav-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#ai">AI agents</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button type="button" onclick="toggleTheme()">Light / dark</button>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <p class="who">Georgy Dunaev, mathematician and software engineer, Berlin / Potsdam</p>
+      <h1>I build software that checks proofs, and prove things about that software.</h1>
+      <p class="lead">
+        I am the author of the proof assistant Obelisk and of an entry in the Archive of Formal Proofs. In industry I
+        wrote an OCaml backend, smart contracts in Standard ML and programs for microcontrollers. I am looking for work in formal
+        verification, proof assistants, AI-assisted mathematics or functional programming.
+      </p>
+      <div class="actions">
+        <a class="btn main" href="mailto:georgedunaev@gmail.com">Write to me</a>
+        <a class="btn" href="CV_EN.pdf">CV (PDF)</a>
+        <a class="btn" href="CV_DE.pdf" hreflang="de">Lebenslauf (PDF)</a>
+        <a class="btn" href="https://github.com/georgydunaev">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/georgy-dunaev">LinkedIn</a>
+      </div>
+    </div>
+    <figure><img src="images/portrait.jpg" width="468" height="558" alt="Portrait of Georgy Dunaev"></figure>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+
+      <div class="feature prose" data-bibtex="@misc{dunaev2026obelisk, author={Dunaev, Georgy}, title={Obelisk Proof Assistant}, year={2026}, url={https://obeliskproofassistant.github.io}}">
+        <h3>Obelisk, a proof assistant</h3>
+        <p>
+          Obelisk checks mathematical proofs written as text files. It is written in Standard ML. For each of its logics, a small
+          trusted part alone decides whether a proof is correct.
+        </p>
+        <ul class="plain">
+          <li>A theory file declares the rules of a logic, and the same checker then checks proofs in that logic. Set theory (ZFC),
+            homotopy type theory and the type theories of Rocq and Lean 4 are written this way.</li>
+          <li>Its library has about 1,200 files of analysis, integration, functional analysis and differential geometry
+            (December 2026), among them the <a href="https://obeliskproofassistant.github.io/texts/functional_analysis/spectral_sums.html">spectral theorem</a>
+            for bounded self-adjoint operators and the
+            <a href="https://obeliskproofassistant.github.io/texts/differential_geometry/hopf_rinow_on_manifold.html">Hopf&ndash;Rinow theorem</a>.</li>
+          <li>Theory files can contain programs. The compiler for them is written in its own language and reproduces itself, also
+            when it is compiled by <a href="https://github.com/georgydunaev/set_theory_prover/blob/main/program/experiments/cakeml/cakeml.dev.md">CakeML</a>, a compiler that is itself proved correct.</li>
+        </ul>
+        <div class="links">
+          <a href="https://obeliskproofassistant.github.io">Website</a>
+          <a href="https://github.com/georgydunaev/set_theory_prover">Source code</a>
+          <a href="https://obeliskproofassistant.github.io/reading-a-proof/index.html">How to read a proof</a>
+          <a href="https://obeliskproofassistant.github.io/tutorials/index.html">Tutorials</a>
+        </div>
+      </div>
+
+      <div class="statement prose">
+        <h3>Six proof checkers, each with a proof that it is correct</h3>
+        <p>
+          A proof checker is a program and can have bugs. I had the checkers of six logics in Obelisk written again as theory
+          files, so that Obelisk can prove theorems about them. For each one it has checked this theorem:
+        </p>
+<pre>Schema checker_correct (input : String) : (Reported (main input))</pre>
+        <p>
+          It says: whatever text the checker is given, every formula that it reports as proved has a proof by the rules of the
+          logic. The tests put mistakes into a checker and confirm that its proof then fails. Not proved yet is that the compiled
+          program does what the theory file says.
+        </p>
+        <div class="links">
+          <a href="https://github.com/georgydunaev/set_theory_prover/blob/main/program/obt/checkers/nbgt_checker_correct.obt">The shortest of the six proofs</a>
+          <a href="https://github.com/georgydunaev/set_theory_prover/blob/main/program/obt/checkers/nbgt_checker.obt.dev.md">What is proved and what must be trusted</a>
+        </div>
+      </div>
+
+      <div class="others prose">
+        <div data-bibtex="@article{Dunaev-AFP-2020, author={Georgy Dunaev}, title={Recursion Theorem in ZF}, journal={Archive of Formal Proofs}, year={2020}, issn={2150-914x}, url={https://www.isa-afp.org/entries/Recursion-Addition.html}}">
+          <h3>Recursion Theorem in ZF</h3>
+          <p class="muted">Archive of Formal Proofs, May 2020</p>
+          <p>
+            A proof in Isabelle/ZF of the recursion theorem for the natural numbers, following Hrbacek and Jech, with addition as
+            an application.
+          </p>
+          <div class="links">
+            <a href="https://www.isa-afp.org/entries/Recursion-Addition.html">Read the entry</a>
+          </div>
         </div>
         <div>
-            <a href="portfolio_ai.html" target="_top" class="switch-link">
-                Modern AI Portal
-            </a>
+          <h3>Logic and set theory in Rocq</h3>
+          <p class="muted">Master's thesis, Lomonosov Moscow State University, 2019</p>
+          <p>
+            Soundness and completeness of propositional logic, soundness of first-order logic, and the axioms of ZFC in a model
+            of sets inside the Calculus of Inductive Constructions.
+          </p>
+          <div class="links">
+            <a href="https://github.com/georgydunaev/draftarticle">Code and report</a>
+          </div>
         </div>
-    </header>
+      </div>
+    </div>
+  </section>
 
-    <iframe class="completeiframe" src="aboutme.html"></iframe>
-        
-    <script type="text/javascript">
-        window.parent.postMessage({
-            type: 'CHANGE_TITLE',
-            title: "Georgy Dunaev"
-        }, '*');
-    </script>
+  <section id="ai">
+    <div class="wrap prose">
+      <h2>How I work with AI agents</h2>
+      <p>
+        Much of Obelisk's code and many of its proofs are written by Claude, Anthropic's model, under my direction. I decide what
+        is built, which axioms and rules are allowed and how statements are presented; the agents write, and the proof checker
+        decides whether a proof is accepted.
+      </p>
+      <p>How I keep the result trustworthy:</p>
+      <ul class="plain">
+        <li>Several agents work in parallel. They claim their parts on a
+          <a href="https://github.com/georgydunaev/set_theory_prover/issues/291">public board</a> and deliver through pull requests.</li>
+        <li>Some agents only look for faults. They try to prove a contradiction, or search the texts for claims without evidence.</li>
+        <li>An external audit found nine errors in the checkers in November 2026. Each is <a href="https://obeliskproofassistant.github.io/soundness/index.html">published with its repair</a>,
+          and tests now guard against them.</li>
+        <li>The design decisions and the <a href="https://obeliskproofassistant.github.io/costs/index.html">costs</a> are published too.</li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- Formal Verification & ML-Generated Manual reference -->
-    <noscript>
-        <div class="noscript-banner" style="padding: 10px 16px; background: #1e293b; color: #f1f5f9; border-bottom: 1px solid #38bdf8; font-family: sans-serif; font-size: 14px;">
-            JavaScript is disabled. Direct links: <a href="aboutme.html" style="color: #38bdf8;">About Georgy Dunaev</a> ·
-            <a href="portfolio_ai.html" style="color: #38bdf8;">Modern Portfolio</a> ·
-            <a href="research/tagged_pairs_regularity.html" style="color: #38bdf8;">Dunaev Tagged Ordered Pairs</a> ·
-            <a href="research/formula_as_type_vs_proof_term_mk_nbg.html" style="color: #38bdf8;">Formulas-as-Types vs. Proof-Term Compilation in MK/NBG</a> (<a href="research/formula_as_type_vs_proof_term_mk_nbg.md" style="color: #38bdf8;">Markdown</a>) ·
-            <a href="https://obeliskproofassistant.github.io/MKTD1A/entries.html" style="color: #38bdf8;">All MKTD1A entries of Obelisk</a> ·
-            <a href="https://obeliskproofassistant.github.io/MKTD1A/outline.html" style="color: #38bdf8;">MKTD1A outline</a> ·
-            <a href="https://obeliskproofassistant.github.io/MKTD3/outline.html" style="color: #38bdf8;">MKTD3 outline</a>
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="job">
+        <p class="when">2017 to present</p>
+        <div>
+          <h3>Independent work in formal verification</h3>
+          <p class="where">Alongside employment and studies</p>
+          <p>Obelisk, the entry in the Archive of Formal Proofs, and formalizations in Rocq and Isabelle/ZF.</p>
         </div>
-        <div class="publication-card" data-topics="set-theory,isabelle-zf,formal-verification" data-bibtex="@article{Dunaev-AFP-2020, author={Georgy Dunaev}, title={Recursion Theorem in ZF}, journal={Archive of Formal Proofs}, year={2020}, issn={2150-914x}, url={https://www.isa-afp.org/entries/Recursion-Addition.html}}">Recursion Theorem in ZF (AFP)</div>
-        <div class="publication-card" data-topics="set-theory,type-systems,formal-verification" data-bibtex="@misc{dunaev2026obelisk, author={Dunaev, Georgy}, title={Obelisk Proof Assistant and Dunaev Tagged Ordered Pairs}, year={2026}, url={https://obeliskproofassistant.github.io}}">Obelisk Proof Assistant</div>
-        <div class="publication-card" data-topics="set-theory,type-systems,formal-verification" data-bibtex="@misc{dunaev2026formulasastypes, author={Dunaev, Georgy}, title={Formulas-as-Types vs. Proof-Term Compilation in Morse-Kelley and NBG Class Theory}, year={2026}, url={https://obeliskproofassistant.github.io}}">Formulas-as-Types vs. Proof-Term Compilation in MK/NBG</div>
-    </noscript>
-    <script src="js/bibtex_copy.js" defer></script>
-    <script src="js/topic_filter.js" defer></script>
+      </div>
+      <div class="job">
+        <p class="when">09/2024 to 04/2025</p>
+        <div>
+          <h3>Student assistant (grader)</h3>
+          <p class="where">University of Potsdam, Institute of Mathematics</p>
+          <p>Graded homework and exams in mathematics courses.</p>
+        </div>
+      </div>
+      <div class="job">
+        <p class="when">06/2019 to 07/2020</p>
+        <div>
+          <h3>Software developer, OCaml backend</h3>
+          <p class="where">BI.ZONE, Moscow</p>
+          <ul class="plain">
+            <li>Developed the backend of a distributed system built on Linux virtualization, in asynchronous OCaml.</li>
+            <li>Wrote tests for C++ and Python code and CI/CD test scenarios.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <p class="when">04/2017 to 04/2019</p>
+        <div>
+          <h3>Software developer and researcher</h3>
+          <p class="where">Blockchain start-up</p>
+          <ul class="plain">
+            <li>Developed smart contracts in Standard ML / CakeML, with formal specifications of safety properties such as the
+              absence of double spending.</li>
+            <li>Worked on the blockchain and the backend.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <p class="when">12/2015 to 03/2016, 07/2016 to 12/2016</p>
+        <div>
+          <h3>Junior engineer</h3>
+          <p class="where">LG Electronics, R&amp;D department, Moscow</p>
+          <ul class="plain">
+            <li>Programmed STM32 microcontrollers for device prototypes.</li>
+            <li>Collected and processed image data of fingerprints, eyes and material surfaces.</li>
+            <li>Built 3D demo scenes for the Oculus Rift headset.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="next">Education</h2>
+      <div class="job">
+        <p class="when">Expected 2027</p>
+        <div><h3>M.Sc. Mathematics</h3><p class="where">University of Potsdam</p></div>
+      </div>
+      <div class="job">
+        <p class="when">2017 to 2019</p>
+        <div><h3>M.Sc. Computer Science</h3><p class="where">Lomonosov Moscow State University, Department of Mathematical Logic and Theory of Algorithms</p></div>
+      </div>
+      <div class="job">
+        <p class="when">2016</p>
+        <div><h3>B.Sc. Applied Mathematics</h3><p class="where">Bauman Moscow State Technical University</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Programming</dt>
+        <dd>Standard ML (Obelisk, smart contracts), OCaml (backend at BI.ZONE), Python (tests and tools), C++ (STL, OpenMP, MPI, CUDA)</dd>
+        <dt>Proof assistants</dt>
+        <dd>Rocq (master's thesis), Isabelle/ZF (Archive of Formal Proofs); also HOL4, HOL Light, Lean and Metamath</dd>
+        <dt>Mathematics</dt>
+        <dd>Mathematical logic, set and class theory, type theory, functional analysis</dd>
+        <dt>Tools</dt>
+        <dd>Linux, Git, Docker, GDB, LaTeX, CI/CD</dd>
+        <dt>Languages</dt>
+        <dd>English C2 (IELTS C1 certificate), German B2 (B1 certificate), Russian (native)</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div>
+        <h2>Contact</h2>
+        <p>Tell me about the problem you are working on. English and German are both fine.</p>
+        <ul>
+          <li><a href="mailto:georgedunaev@gmail.com">georgedunaev@gmail.com</a></li>
+          <li><a href="https://linkedin.com/in/georgy-dunaev">linkedin.com/in/georgy-dunaev</a></li>
+          <li><a href="https://github.com/georgydunaev">github.com/georgydunaev</a></li>
+          <li><a href="georgy_dunaev.vcf" download>Save my contact (vCard)</a></li>
+        </ul>
+      </div>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="361ac473-9aee-40a6-b52d-01cfd484914c">
+        <input type="hidden" name="subject" value="New Contact from georgydunaev.github.io">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+        <label for="email">Your email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit" class="btn main">Send message</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Georgy Dunaev</span>
+    <a href="research/tagged_pairs_regularity.html">Note: ordered pairs of proper classes</a>
+    <a href="research/formula_as_type_vs_proof_term_mk_nbg.html">Note: formulas as types</a>
+    <a href="business_card.html">Business card</a>
+    <span id="portal-switch-banner"><a href="classic.html">Classic page</a></span>
+  </div>
+</footer>
+
+<script src="js/scroll_spy.js" defer></script>
 </body>
 </html>

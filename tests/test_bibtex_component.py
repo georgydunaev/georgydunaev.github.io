@@ -18,7 +18,7 @@ class TestBibtexComponent(unittest.TestCase):
         self.assertIn("Copied!", text)
 
     def test_publication_cards_have_non_empty_data_bibtex(self):
-        for page_name in ("index.html", "portfolio_ai.html"):
+        for page_name in ("index.html",):
             html = (REPO_DIR / page_name).read_text(encoding="utf-8")
             matches = re.findall(r'data-bibtex="([^"]+)"', html)
             self.assertGreaterEqual(len(matches), 2, f"{page_name} must have publication cards with data-bibtex")

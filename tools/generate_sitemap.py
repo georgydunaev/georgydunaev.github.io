@@ -7,7 +7,6 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 urls = [
     "https://georgydunaev.github.io/",
     "https://georgydunaev.github.io/aboutme.html",
-    "https://georgydunaev.github.io/portfolio_ai.html",
     "https://georgydunaev.github.io/classic.html",
     "https://georgydunaev.github.io/business_card.html",
     "https://georgydunaev.github.io/interactive_diagrams.html",
