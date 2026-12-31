@@ -6,7 +6,6 @@
 - **Three pages:** `index.html` (for employers; its section `everything` is the long list of PDFs, publications and projects that the operator wants there, 2026-12-31), `links.html` (the address of the QR codes) and `business_card.html`.
 - **Old addresses** only lead on; `tests/test_portfolio_integrity.py` lists them with their targets. Do not delete them.
 - **Mathematics about Obelisk** belongs on obeliskproofassistant.github.io, not here (operator, 2026-12-31).
-- **`CV_Executive.pdf` is not linked** until the operator has approved the new version (CV repository, pull request 3).
 - **Tone:** serious and factual (operator, 2026-12-31). No games, slogans or names of agents.
 
 ## The first page (`index.html`)
