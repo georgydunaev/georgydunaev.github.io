@@ -22,5 +22,5 @@ Non-attacking AI agents, academic search indexers, and answer engines are welcom
 ## Portfolio & Interactive Pages
 
 - [Portfolio & Technical Overview](https://georgydunaev.github.io/): Engineering and formal verification portfolio.
-- [About Me](https://georgydunaev.github.io/classic.html): The classic page: contact form, documents and repositories.
-- [Some Proofs in Category Theory](https://georgydunaev.github.io/yoneda_ai.html): Summary of an AI-assisted monograph on the Yoneda Lemma (not machine-checked).
+- [Publications, PDFs and projects](https://georgydunaev.github.io/#everything): All publications, PDFs and projects with links to code and texts.
+- [Some Proofs in Category Theory](https://obeliskproofassistant.github.io/yoneda_ai.html): Summary of an AI-assisted monograph on the Yoneda Lemma (not machine-checked).
