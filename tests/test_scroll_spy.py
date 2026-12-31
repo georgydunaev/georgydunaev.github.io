@@ -11,7 +11,7 @@ Layers:
      document-order selection, bottom snap, top reset, hashchange support,
      and aria-current accessibility semantics.
   3. Privacy: zero network I/O, zero storage, zero dynamic code evaluation.
-  4. Wiring: portfolio_ai.html loads the script and every nav fragment link
+  4. Wiring: index.html loads the script and every nav fragment link
      resolves to a real in-page section id (cross-validated against the DOM).
   5. Functional: the module is executed in a deterministic fake DOM via Node
      (tests/scroll_spy_functional.mjs) — section transitions, exact sentinel
@@ -28,7 +28,7 @@ from pathlib import Path
 REPO_DIR = Path(__file__).resolve().parent.parent
 SCRIPT_PATH = REPO_DIR / "js" / "scroll_spy.js"
 HARNESS_PATH = REPO_DIR / "tests" / "scroll_spy_functional.mjs"
-PAGE_PATH = REPO_DIR / "portfolio_ai.html"
+PAGE_PATH = REPO_DIR / "index.html"
 
 NODE_BIN = shutil.which("node")
 
@@ -98,7 +98,7 @@ class TestScrollSpyWiring(unittest.TestCase):
 
     def test_nav_fragment_links_resolve_to_real_sections(self):
         html = read_text(PAGE_PATH)
-        self.assertIn("<nav", html, "portfolio_ai.html must contain the navigation header")
+        self.assertIn("<nav", html, "index.html must contain the navigation header")
         fragment_ids = {m for m in re.findall(r'<a href="#([^"]*)"', html) if m}
         section_ids = set(re.findall(r'id="([^"]+)"', html))
         self.assertGreaterEqual(len(fragment_ids), 5, "expected the full nav anchor set")

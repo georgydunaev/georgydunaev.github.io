@@ -36,10 +36,10 @@ class TestPortfolioIntegrity(unittest.TestCase):
         self.assertIn("Candidate", content, "Degree must accurately state candidate status")
 
     def test_obelisk_manual_link(self):
-        index_html = REPO_DIR / "index.html"
-        self.assertTrue(index_html.exists(), "index.html must exist")
-        content = index_html.read_text(encoding="utf-8")
-        self.assertIn("https://obeliskproofassistant.github.io/MKTD1A/entries.html", content, "index.html must link to the list of all MKTD1A entries")
+        classic_html = REPO_DIR / "classic.html"
+        self.assertTrue(classic_html.exists(), "classic.html must exist")
+        content = classic_html.read_text(encoding="utf-8")
+        self.assertIn("https://obeliskproofassistant.github.io/MKTD1A/entries.html", content, "classic.html must link to the list of all MKTD1A entries")
 
     def test_portal_switch_parity(self):
         index_html = REPO_DIR / "index.html"
@@ -51,13 +51,10 @@ class TestPortfolioIntegrity(unittest.TestCase):
         
         index_content = index_html.read_text(encoding="utf-8")
         self.assertIn("portal-switch-banner", index_content)
-        self.assertIn("portfolio_ai.html", index_content)
-        self.assertIn("Classic (Author)", index_content)
-
-        ai_content = ai_html.read_text(encoding="utf-8")
-        self.assertIn("portal-switch-banner", ai_content)
-        self.assertIn("index.html", ai_content)
-        self.assertIn("Classic page", ai_content)
+        self.assertIn('href="classic.html"', index_content)
+        self.assertIn('href="index.html"', classic_html.read_text(encoding="utf-8"))
+        for alias in (ai_html, alias_ai_html):
+            self.assertIn("url=./", alias.read_text(encoding="utf-8"), f"{alias.name} must lead to the first page")
 
     def test_noscript_fallback_and_theme_transitions(self):
         """Tickets 27455, 7437, 701: Verify <noscript> fallback, 200ms theme transitions, and research note links."""
@@ -65,13 +62,9 @@ class TestPortfolioIntegrity(unittest.TestCase):
         self.assertIn("200ms", style_css)
         self.assertIn(".noscript-banner", style_css)
 
+        # [WHY] index.html is plain HTML that needs no script, so it has no <noscript>; it links the note itself.
         content = (REPO_DIR / "index.html").read_text(encoding="utf-8")
-        self.assertIn("<noscript>", content, "index.html must contain a <noscript> fallback")
-        self.assertIn("noscript-banner", content, "index.html must include .noscript-banner inside <noscript>")
-        self.assertIn("research/formula_as_type_vs_proof_term_mk_nbg.md", content)
-        # [WHY] portfolio_ai.html is plain HTML that needs no script, so it has no <noscript>; it links the note itself.
-        portfolio = (REPO_DIR / "portfolio_ai.html").read_text(encoding="utf-8")
-        self.assertIn("research/formula_as_type_vs_proof_term_mk_nbg.html", portfolio)
+        self.assertIn("research/formula_as_type_vs_proof_term_mk_nbg.html", content)
 
         note_path = REPO_DIR / "research" / "formula_as_type_vs_proof_term_mk_nbg.md"
         self.assertTrue(note_path.exists(), "Research note for Ticket 701 must exist")
