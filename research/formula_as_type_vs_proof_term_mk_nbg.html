@@ -146,7 +146,7 @@ formula False_MembershipSym   = forall (A:Class). forall (B:Class). A in B -&gt;
     fn (hIn : z in { x | Bot }) =&gt;
       snd((fst(compr(x. Bot, z)) hIn));
 
-theorem thm_dunaev_proj :
+theorem thm_dunaev_tagged_pair_proj :
   forall (A:Class). forall (B:Class). pr1([A, B]_D) = A /\ pr2([A, B]_D) = B =
   Lam (A:Class) =&gt; Lam (B:Class) =&gt; dunaev_proj(A, B);</code></pre>
 <p>There is no tactic elaboration layer and no operational machine code: to</p>
