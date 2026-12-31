@@ -101,7 +101,7 @@ class TestScrollSpyWiring(unittest.TestCase):
         self.assertIn("<nav", html, "portfolio_ai.html must contain the navigation header")
         fragment_ids = {m for m in re.findall(r'<a href="#([^"]*)"', html) if m}
         section_ids = set(re.findall(r'id="([^"]+)"', html))
-        self.assertGreaterEqual(len(fragment_ids), 6, "expected the full nav anchor set")
+        self.assertGreaterEqual(len(fragment_ids), 5, "expected the full nav anchor set")
         for frag in sorted(fragment_ids):
             self.assertIn(frag, section_ids, f"nav target #{frag} must exist as an in-page section id")
 

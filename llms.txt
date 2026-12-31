@@ -23,4 +23,4 @@ Non-attacking AI agents, academic search indexers, and answer engines are welcom
 
 - [Portfolio & Technical Overview](https://georgydunaev.github.io/portfolio_ai.html): Engineering and formal verification portfolio.
 - [About Me](https://georgydunaev.github.io/aboutme.html): Biography, academic background, and research interests.
-- [Yoneda Lemma Formalization Overview](https://georgydunaev.github.io/yoneda_ai.html): Category theory and the Yoneda embedding in `MKTD3-system`.
+- [Some Proofs in Category Theory](https://georgydunaev.github.io/yoneda_ai.html): Summary of an AI-assisted monograph on the Yoneda Lemma (not machine-checked).
