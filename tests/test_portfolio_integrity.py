@@ -15,6 +15,7 @@ MOVED = {
     "portfolio_ai.html": "./",
     "ai.html": "./",
     "ai_version.html": "./",
+    "antivibecoding.html": "./",
     "classic.html": "./#everything",
     "aboutme.html": "./#everything",
     "hub.html": "./links.html",

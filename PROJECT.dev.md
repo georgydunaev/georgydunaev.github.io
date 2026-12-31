@@ -6,7 +6,7 @@
 - **Three pages:** `index.html` (for employers; its section `everything` is the long list of PDFs, publications and projects that the operator wants there, 2026-12-31), `links.html` (the address of the QR codes) and `business_card.html`.
 - **Old addresses** only lead on; `tests/test_portfolio_integrity.py` lists them with their targets. Do not delete them.
 - **Mathematics about Obelisk** belongs on obeliskproofassistant.github.io, not here (operator, 2026-12-31).
-- **`antivibecoding.html` is hidden:** noindex, no links, not in sitemap, feed or llms.txt (operator, 2026-12-09).
+- **Tone:** serious and factual (operator, 2026-12-31). No games, slogans or names of agents.
 
 ## The first page (`index.html`)
 - The first page of the site since 2026-12-31 (decision of the operator).

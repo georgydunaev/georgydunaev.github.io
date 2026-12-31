@@ -175,10 +175,10 @@
     <a class="name" href="#">Georgy Dunaev</a>
     <ul class="nav-links">
       <li><a href="#work">Work</a></li>
-      <li><a href="#ai">AI agents</a></li>
+      <li><a href="#method">Method</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#everything">List of PDFs</a></li>
       <li><a href="#skills">Skills</a></li>
+      <li><a href="#everything">Publications</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <button type="button" onclick="toggleTheme()">Light / dark</button>
@@ -286,22 +286,20 @@ Thm add_zero : (Pi (n : Nat) -&gt; (Id Nat (plus n 0) n))
     </div>
   </section>
 
-  <section id="ai">
+  <section id="method">
     <div class="wrap prose">
-      <h2>How I work with AI agents</h2>
+      <h2>How Obelisk is developed</h2>
       <p>
         Much of Obelisk's code and many of its proofs are written by Claude, Anthropic's model, under my direction. I decide what
-        is built, which axioms and rules are allowed and how statements are presented; the agents write, and the proof checker
-        decides whether a proof is accepted.
+        is built, which axioms and rules are allowed and how statements are presented. A proof counts only if the proof checker
+        accepts it.
       </p>
-      <p>How I keep the result trustworthy:</p>
       <ul class="plain">
-        <li>Several agents work in parallel. They claim their parts on a
-          <a href="https://github.com/georgydunaev/set_theory_prover/issues/291">public board</a> and deliver through pull requests.</li>
-        <li>Some agents only look for faults. They try to prove a contradiction, or search the texts for claims without evidence.</li>
         <li>An external audit found nine errors in the checkers in November 2026. Each is <a href="https://obeliskproofassistant.github.io/soundness/index.html">published with its repair</a>,
           and tests now guard against them.</li>
-        <li>The design decisions and the <a href="https://obeliskproofassistant.github.io/costs/index.html">costs</a> are published too.</li>
+        <li>The checkers are attacked on purpose, by attempts to prove a contradiction, and the texts are searched for claims without
+          evidence.</li>
+        <li>The <a href="https://obeliskproofassistant.github.io/decisions/index.html">design decisions</a> are public, with their reasons.</li>
       </ul>
     </div>
   </section>
@@ -448,7 +446,6 @@ Thm add_zero : (Pi (n : Nat) -&gt; (Id Nat (plus n 0) n))
             <li><span><b>Obelisk</b>, proof assistant in Standard ML</span> <span class="to"><a href="https://obeliskproofassistant.github.io/" aria-label="Obelisk: Site">Site</a> <a href="https://github.com/georgydunaev/set_theory_prover" aria-label="Obelisk: Code">Code</a></span></li>
             <li><span><b>VerifiedMathFoundations</b>, the deduction theorem and the soundness of the predicate calculus in Rocq</span> <span class="to"><a href="https://github.com/georgydunaev/VerifiedMathFoundations" aria-label="VerifiedMathFoundations: Code">Code</a></span></li>
             <li><span><b>JechExercises and Jech</b>, exercises and theorems from Jech's <cite>Set Theory</cite> in Isabelle/ZF</span> <span class="to"><a href="https://github.com/georgydunaev/JechExercises" aria-label="JechExercises and Jech: Exercises">Exercises</a> <a href="https://github.com/georgydunaev/Jech" aria-label="JechExercises and Jech: Theorems">Theorems</a></span></li>
-            <li><span><b>some_cubical_proofs</b>, small proofs in cubical type theory</span> <span class="to"><a href="https://github.com/georgydunaev/some_cubical_proofs" aria-label="some_cubical_proofs: Code">Code</a></span></li>
             <li><span><b>problem_with_exceptions</b>, an experiment with the translation of exceptions in CakeML</span> <span class="to"><a href="https://github.com/georgydunaev/problem_with_exceptions" aria-label="problem_with_exceptions: Code">Code</a></span></li>
           </ul>
         </div>
@@ -457,11 +454,8 @@ Thm add_zero : (Pi (n : Nat) -&gt; (Id Nat (plus n 0) n))
         <h3>Programs</h3>
         <div>
           <ul>
-            <li><span><b>Platform for coding agents</b>, my setup for running several AI models as coding agents: containers, a local GitLab server, a queue of tickets, and a table of how often the work of each model was accepted. The code is not public</span> <span class="to"><a href="images/agent_scoreboard.png" aria-label="Platform for coding agents: Screenshot">Screenshot</a></span></li>
-            <li><span><b>Dune 3000</b>, a real-time strategy game in the browser, written by agents on that platform</span> <span class="to"><a href="https://rtsdune3000.github.io/" aria-label="Dune 3000: Play">Play</a></span></li>
+            <li><span><b>Platform for coding with several AI models</b>, containers, a local GitLab server, a queue of tickets, and a record of how often the work of each model was accepted; the code is not public</span> <span class="to"></span></li>
             <li><span><b>Voice room</b>, push-to-talk calls for up to four people, directly between browsers (WebRTC)</span> <span class="to"><a href="https://iumvo.github.io/" aria-label="Voice room: Open">Open</a> <a href="https://github.com/georgydunaev/iumvo.github.io" aria-label="Voice room: Code">Code</a></span></li>
-            <li><span><b>tictactoe</b>, a minimax engine in Standard ML and Python</span> <span class="to"><a href="https://github.com/georgydunaev/tictactoe" aria-label="tictactoe: Code">Code</a></span></li>
-            <li><span><b>wifi_rtl8723de</b>, notes and scripts for a Linux driver of a Realtek Wi-Fi card</span> <span class="to"><a href="https://github.com/georgydunaev/wifi_rtl8723de" aria-label="wifi_rtl8723de: Code">Code</a></span></li>
           </ul>
         </div>
       </div>
