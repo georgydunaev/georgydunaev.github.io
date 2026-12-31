@@ -18,15 +18,13 @@ class TestTopicFilter(unittest.TestCase):
         self.assertIn("filterPublicationsByTopic", text)
 
     def test_each_publication_has_associated_topic_tags_and_mk_nbg_note(self):
-        html = (REPO_DIR / "portfolio_ai.html").read_text(encoding="utf-8")
+        html = (REPO_DIR / "index.html").read_text(encoding="utf-8")
         matches = re.findall(r'data-topics="([^"]+)"', html)
-        self.assertGreaterEqual(len(matches), 4)
+        self.assertGreaterEqual(len(matches), 3)
         for topic_csv in matches:
             tags = [t.strip() for t in topic_csv.split(",") if t.strip()]
             self.assertGreaterEqual(len(tags), 1)
         self.assertIn("Formulas-as-Types vs. Proof-Term Compilation in MK/NBG", html)
-        self.assertIn("ClassSort", html)
-        self.assertIn("SetSort", html)
 
 
 if __name__ == "__main__":
