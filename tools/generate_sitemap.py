@@ -6,16 +6,10 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 urls = [
     "https://georgydunaev.github.io/",
-    "https://georgydunaev.github.io/aboutme.html",
-    "https://georgydunaev.github.io/classic.html",
     "https://georgydunaev.github.io/business_card.html",
-    "https://georgydunaev.github.io/interactive_diagrams.html",
-    "https://georgydunaev.github.io/yoneda_ai.html",
-    "https://georgydunaev.github.io/hub.html",
     "https://georgydunaev.github.io/links.html",
     "https://georgydunaev.github.io/CV_EN.pdf",
     "https://georgydunaev.github.io/CV_DE.pdf",
-    "https://georgydunaev.github.io/cover_letter_en.pdf",
     "https://georgydunaev.github.io/llms.txt",
     "https://georgydunaev.github.io/llms-full.txt"
 ]

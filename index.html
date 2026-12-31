@@ -118,6 +118,7 @@
     .statement h3 { margin-bottom: .5rem; }
     pre { background: var(--soft); border-radius: 8px; padding: 1rem 1.15rem; margin: 1rem 0; font: .95rem/1.55 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
     .others { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 2.75rem; }
+    .more { margin-top: 2rem; font-weight: 600; }
     .others h3 { margin-bottom: .4rem; }
 
     .job { display: grid; grid-template-columns: 11rem 1fr; gap: 1.5rem; }
@@ -125,6 +126,15 @@
     .job .when { color: var(--muted); font-size: 1rem; padding-top: .15rem; }
     .job .where { color: var(--muted); margin-bottom: .4rem; }
     h2.next { margin-top: 3rem; }
+
+    .group { display: grid; grid-template-columns: 11rem 1fr; gap: 1.5rem; }
+    .group + .group { margin-top: 2.25rem; }
+    .group h3 { font-size: 1.0625rem; }
+    .group ul { list-style: none; }
+    .group p + ul { margin-top: .5rem; }
+    .group li { display: flex; justify-content: space-between; gap: 1.5rem; padding: .4rem 0; border-bottom: 1px solid var(--line); }
+    .group b { font-weight: 600; }
+    .group .to { display: flex; flex-wrap: wrap; justify-content: flex-end; align-content: flex-start; gap: 0 .9rem; flex: 0 0 auto; max-width: 15rem; }
 
     dl.skills { display: grid; grid-template-columns: 11rem 1fr; gap: .9rem 1.5rem; }
     dl.skills dt { font-weight: 600; }
@@ -148,7 +158,9 @@
       section { padding: 2.5rem 0; }
       .feature { padding: 1.35rem; }
       .others, .contact { grid-template-columns: 1fr; gap: 2rem; }
-      .job, dl.skills { grid-template-columns: 1fr; gap: .15rem; }
+      .group li { flex-direction: column; gap: 0; padding: .55rem 0; }
+      .group .to { justify-content: flex-start; max-width: none; }
+      .job, .group, dl.skills { grid-template-columns: 1fr; gap: .15rem; }
       dl.skills dd { margin-bottom: .9rem; }
     }
     @media print { header.top, form, .actions { display: none; } section { padding: 1.25rem 0; } }
@@ -165,6 +177,7 @@
       <li><a href="#work">Work</a></li>
       <li><a href="#ai">AI agents</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#everything">List of PDFs</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -197,7 +210,7 @@
     <div class="wrap">
       <h2>Selected work</h2>
 
-      <div class="feature prose" data-bibtex="@misc{dunaev2026obelisk, author={Dunaev, Georgy}, title={Obelisk Proof Assistant}, year={2026}, url={https://obeliskproofassistant.github.io}}">
+      <div class="feature prose">
         <h3>Obelisk, a proof assistant</h3>
         <p>
           Obelisk checks mathematical proofs written as text files. It is written in Standard ML. For each of its logics, a small
@@ -246,7 +259,7 @@ Thm add_zero : (Pi (n : Nat) -&gt; (Id Nat (plus n 0) n))
       </div>
 
       <div class="others prose">
-        <div data-bibtex="@article{Dunaev-AFP-2020, author={Georgy Dunaev}, title={Recursion Theorem in ZF}, journal={Archive of Formal Proofs}, year={2020}, issn={2150-914x}, url={https://www.isa-afp.org/entries/Recursion-Addition.html}}">
+        <div>
           <h3>Recursion Theorem in ZF</h3>
           <p class="muted">Archive of Formal Proofs, May 2020</p>
           <p>
@@ -269,6 +282,7 @@ Thm add_zero : (Pi (n : Nat) -&gt; (Id Nat (plus n 0) n))
           </div>
         </div>
       </div>
+      <p class="more"><a href="#everything">All publications, PDFs and projects</a></p>
     </div>
   </section>
 
@@ -381,6 +395,89 @@ Thm add_zero : (Pi (n : Nat) -&gt; (Id Nat (plus n 0) n))
     </div>
   </section>
 
+  <section id="everything">
+    <div class="wrap">
+      <h2>Publications, PDFs and projects</h2>
+      <div class="group">
+        <h3>Publications and longer texts</h3>
+        <div>
+          <ul>
+            <li><span><b>Recursion Theorem in ZF</b>, Archive of Formal Proofs, May 2020, Isabelle/ZF</span> <span class="to"><a href="https://www.isa-afp.org/entries/Recursion-Addition.html" aria-label="Recursion Theorem in ZF: Entry">Entry</a></span></li>
+            <li><span><b>Obelisk Proof Assistant</b>, entry in the list of publications and projects of AI4Math Berlin-Brandenburg, 2026</span> <span class="to"><a href="https://ai4math.de/publications/the-obelisk-proof-assistant/" aria-label="Obelisk Proof Assistant: Entry">Entry</a></span></li>
+            <li><span><b>First-order logic and ZFC in Rocq</b>, technical report of 2019 on the work for my master's thesis, in Russian</span> <span class="to"><a href="https://github.com/georgydunaev/draftarticle/releases/download/v1/technical_report.pdf" aria-label="First-order logic and ZFC in Rocq: PDF">PDF</a> <a href="https://github.com/georgydunaev/draftarticle" aria-label="First-order logic and ZFC in Rocq: Code">Code</a></span></li>
+            <li><span><b>Class-Theoretic Foundations of Mathematics &amp; Applications</b>, unfinished book</span> <span class="to"><a href="https://obeliskproofassistant.github.io/foundations.pdf" aria-label="Class-Theoretic Foundations of Mathematics &amp; Applications: PDF">PDF</a></span></li>
+            <li><span><b>Some Proofs in Category Theory: The Yoneda Lemma</b>, written with AI assistance, not machine-checked</span> <span class="to"><a href="https://github.com/georgydunaev/yoneda_ai/releases/download/v0.1/yoneda_agy.pdf" aria-label="Some Proofs in Category Theory: The Yoneda Lemma: PDF">PDF</a> <a href="https://obeliskproofassistant.github.io/yoneda_ai.html" aria-label="Some Proofs in Category Theory: The Yoneda Lemma: Summary">Summary</a> <a href="https://github.com/georgydunaev/yoneda_ai" aria-label="Some Proofs in Category Theory: The Yoneda Lemma: Sources">Sources</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Papers on class theory</h3>
+        <div>
+          <p class="muted">From the Obelisk project, partly written by AI agents under my direction. Proofs on paper; the <a href="https://obeliskproofassistant.github.io/papers/index.html">list of all papers</a> says what is also machine-checked.</p>
+          <ul>
+            <li><span><b>Four Basic Theorems of Class Theory</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/papers/math/basic_theorems.pdf" aria-label="Four Basic Theorems of Class Theory: PDF">PDF</a></span></li>
+            <li><span><b>Ordinal Arithmetic</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/papers/math/ordinal_arithmetic.pdf" aria-label="Ordinal Arithmetic: PDF">PDF</a></span></li>
+            <li><span><b>Cardinal Arithmetic and Induction on Cardinals</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/papers/math/cardinal_arithmetic.pdf" aria-label="Cardinal Arithmetic and Induction on Cardinals: PDF">PDF</a></span></li>
+            <li><span><b>The Union Axiom and Limitation of Size</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/papers/math/union_and_size.pdf" aria-label="The Union Axiom and Limitation of Size: PDF">PDF</a></span></li>
+            <li><span><b>NBG inside Morse&ndash;Kelley Class Theory</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/papers/math/nbg_inside_mk.pdf" aria-label="NBG inside Morse&ndash;Kelley Class Theory: PDF">PDF</a></span></li>
+            <li><span><b>The Inference of MKT Modelled inside MKT</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/papers/math/inference_of_mkt.pdf" aria-label="The Inference of MKT Modelled inside MKT: PDF">PDF</a></span></li>
+            <li><span><b>Extension by Constants</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/papers/math/extension_by_constants.pdf" aria-label="Extension by Constants: PDF">PDF</a></span></li>
+            <li><span><b>Extension by Definitions</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/papers/math/extension_by_definitions.pdf" aria-label="Extension by Definitions: PDF">PDF</a></span></li>
+            <li><span><b>Why Leibniz Equality May Be Added</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/papers/math/leibniz_equality.pdf" aria-label="Why Leibniz Equality May Be Added: PDF">PDF</a></span></li>
+            <li><span><b>The Continuum Hypothesis Is Consistent with ZFC</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/papers/zfct/ch_consistent.pdf" aria-label="The Continuum Hypothesis Is Consistent with ZFC: PDF">PDF</a></span></li>
+            <li><span><b>The Negation of the Continuum Hypothesis Is Consistent with ZFC</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/papers/zfct/not_ch_consistent.pdf" aria-label="The Negation of the Continuum Hypothesis Is Consistent with ZFC: PDF">PDF</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Explanations and tutorials</h3>
+        <div>
+          <ul>
+            <li><span><b>Dunaev pairs</b>, ordered pairs of proper classes</span> <span class="to"><a href="https://obeliskproofassistant.github.io/docs/DUNAEV_PAIRS.html" aria-label="Dunaev pairs: Page">Page</a></span></li>
+            <li><span><b>Formulas are types, proofs are terms</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/docs/FORMULAS_AS_TYPES.html" aria-label="Formulas are types, proofs are terms: Page">Page</a></span></li>
+            <li><span><b>Quotation and antiquotation in Obelisk</b></span> <span class="to"><a href="https://obeliskproofassistant.github.io/docs/QUOTATION_AND_ANTIQUOTATION_IN_OBELISK.html" aria-label="Quotation and antiquotation in Obelisk: Page">Page</a></span></li>
+            <li><span><b>Writing theory files</b>, tutorial</span> <span class="to"><a href="https://obeliskproofassistant.github.io/tutorials/obt_tutorial.pdf" aria-label="Writing theory files: PDF">PDF</a></span></li>
+            <li><span><b>Programs in theory files</b>, tutorial</span> <span class="to"><a href="https://obeliskproofassistant.github.io/tutorials/compiler_tutorial.pdf" aria-label="Programs in theory files: PDF">PDF</a> <a href="https://obeliskproofassistant.github.io/tutorials/index.html" aria-label="Programs in theory files: All tutorials">All tutorials</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Proofs and code</h3>
+        <div>
+          <ul>
+            <li><span><b>Obelisk</b>, proof assistant in Standard ML</span> <span class="to"><a href="https://obeliskproofassistant.github.io/" aria-label="Obelisk: Site">Site</a> <a href="https://github.com/georgydunaev/set_theory_prover" aria-label="Obelisk: Code">Code</a></span></li>
+            <li><span><b>VerifiedMathFoundations</b>, the deduction theorem and the soundness of the predicate calculus in Rocq</span> <span class="to"><a href="https://github.com/georgydunaev/VerifiedMathFoundations" aria-label="VerifiedMathFoundations: Code">Code</a></span></li>
+            <li><span><b>JechExercises and Jech</b>, exercises and theorems from Jech's <cite>Set Theory</cite> in Isabelle/ZF</span> <span class="to"><a href="https://github.com/georgydunaev/JechExercises" aria-label="JechExercises and Jech: Exercises">Exercises</a> <a href="https://github.com/georgydunaev/Jech" aria-label="JechExercises and Jech: Theorems">Theorems</a></span></li>
+            <li><span><b>some_cubical_proofs</b>, small proofs in cubical type theory</span> <span class="to"><a href="https://github.com/georgydunaev/some_cubical_proofs" aria-label="some_cubical_proofs: Code">Code</a></span></li>
+            <li><span><b>problem_with_exceptions</b>, an experiment with the translation of exceptions in CakeML</span> <span class="to"><a href="https://github.com/georgydunaev/problem_with_exceptions" aria-label="problem_with_exceptions: Code">Code</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Programs</h3>
+        <div>
+          <ul>
+            <li><span><b>Platform for coding agents</b>, my setup for running several AI models as coding agents: containers, a local GitLab server, a queue of tickets, and a table of how often the work of each model was accepted. The code is not public</span> <span class="to"><a href="images/agent_scoreboard.png" aria-label="Platform for coding agents: Screenshot">Screenshot</a></span></li>
+            <li><span><b>Dune 3000</b>, a real-time strategy game in the browser, written by agents on that platform</span> <span class="to"><a href="https://rtsdune3000.github.io/" aria-label="Dune 3000: Play">Play</a></span></li>
+            <li><span><b>Voice room</b>, push-to-talk calls for up to four people, directly between browsers (WebRTC)</span> <span class="to"><a href="https://iumvo.github.io/" aria-label="Voice room: Open">Open</a> <a href="https://github.com/georgydunaev/iumvo.github.io" aria-label="Voice room: Code">Code</a></span></li>
+            <li><span><b>tictactoe</b>, a minimax engine in Standard ML and Python</span> <span class="to"><a href="https://github.com/georgydunaev/tictactoe" aria-label="tictactoe: Code">Code</a></span></li>
+            <li><span><b>wifi_rtl8723de</b>, notes and scripts for a Linux driver of a Realtek Wi-Fi card</span> <span class="to"><a href="https://github.com/georgydunaev/wifi_rtl8723de" aria-label="wifi_rtl8723de: Code">Code</a></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Documents</h3>
+        <div>
+          <ul>
+            <li><span><b>Curriculum vitae</b></span> <span class="to"><a href="CV_EN.pdf" aria-label="Curriculum vitae: English PDF">English PDF</a> <a href="CV_DE.pdf" aria-label="Curriculum vitae: German PDF">German PDF</a> <a href="CV_Executive.pdf" aria-label="Curriculum vitae: One page, English PDF">One page, English PDF</a></span></li>
+            <li><span><b>Cover letter</b></span> <span class="to"><a href="cover_letter_en.pdf" aria-label="Cover letter: PDF">PDF</a></span></li>
+            <li><span><b>Business card</b></span> <span class="to"><a href="business_card.html" aria-label="Business card: Page">Page</a> <a href="business_card.pdf" aria-label="Business card: PDF">PDF</a> <a href="georgy_dunaev.vcf" aria-label="Business card: vCard">vCard</a></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="contact">
     <div class="wrap contact">
       <div>
@@ -411,10 +508,8 @@ Thm add_zero : (Pi (n : Nat) -&gt; (Id Nat (plus n 0) n))
 <footer>
   <div class="wrap">
     <span>&copy; 2026 Georgy Dunaev</span>
-    <a href="research/tagged_pairs_regularity.html">Note: ordered pairs of proper classes</a>
-    <a href="research/formula_as_type_vs_proof_term_mk_nbg.html">Note: formulas as types, proofs as terms</a>
+    <a href="links.html">All links</a>
     <a href="business_card.html">Business card</a>
-    <span id="portal-switch-banner"><a href="classic.html">Classic page</a></span>
   </div>
 </footer>
 

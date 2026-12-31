@@ -1,73 +1,57 @@
 #!/usr/bin/env python3
-"""
-georgydunaev.github.io/tests/test_portfolio_integrity.py
-Automated verification for portfolio stylesheets, interactive SVG diagrams,
-academic degree alignment, and formal logic links.
+"""The structure of the site: old addresses lead to a page, and the pages say what they must.
+
+Run:  python3 tests/test_portfolio_integrity.py
 """
 
+import re
 import unittest
 from pathlib import Path
 
 REPO_DIR = Path(__file__).resolve().parent.parent
 
-class TestPortfolioIntegrity(unittest.TestCase):
-    def test_css_stylesheet_exists_and_defines_variables(self):
-        style_css = REPO_DIR / "css" / "style.css"
-        self.assertTrue(style_css.exists(), "css/style.css must exist")
-        content = style_css.read_text(encoding="utf-8")
-        required_vars = ["--bg-card", "--border-color", "--text-main", "--highlight"]
-        for var in required_vars:
-            self.assertIn(var, content, f"css/style.css must define CSS variable {var}")
+# Address that stays for old links -> where it leads.
+MOVED = {
+    "portfolio_ai.html": "./",
+    "ai.html": "./",
+    "ai_version.html": "./",
+    "classic.html": "./#everything",
+    "aboutme.html": "./#everything",
+    "hub.html": "./links.html",
+    "yoneda_ai.html": "https://obeliskproofassistant.github.io/yoneda_ai.html",
+    "interactive_diagrams.html": "https://obeliskproofassistant.github.io/yoneda_ai.html",
+    "research/tagged_pairs_regularity.html": "https://obeliskproofassistant.github.io/docs/DUNAEV_PAIRS.html",
+    "research/formula_as_type_vs_proof_term_mk_nbg.html":
+        "https://obeliskproofassistant.github.io/docs/FORMULAS_AS_TYPES.html",
+}
+PAGES = ["index.html", "links.html", "business_card.html"]
 
-    def test_interactive_diagrams_script_and_markup(self):
-        diag_html = REPO_DIR / "interactive_diagrams.html"
-        self.assertTrue(diag_html.exists(), "interactive_diagrams.html must exist")
-        content = diag_html.read_text(encoding="utf-8")
-        self.assertIn("css/style.css", content)
-        self.assertIn("node-group", content)
-        self.assertIn("highlightYoneda", content)
-        self.assertIn("highlightFunctor", content)
-        self.assertIn("addEventListener('pointerdown'", content)
 
-    def test_academic_degree_alignment(self):
-        bc_html = REPO_DIR / "business_card.html"
-        self.assertTrue(bc_html.exists(), "business_card.html must exist")
-        content = bc_html.read_text(encoding="utf-8")
-        self.assertIn("Candidate", content, "Degree must accurately state candidate status")
+def read(name):
+    return (REPO_DIR / name).read_text(encoding="utf-8")
 
-    def test_obelisk_manual_link(self):
-        classic_html = REPO_DIR / "classic.html"
-        self.assertTrue(classic_html.exists(), "classic.html must exist")
-        content = classic_html.read_text(encoding="utf-8")
-        self.assertIn("https://obeliskproofassistant.github.io/MKTD1A/entries.html", content, "classic.html must link to the list of all MKTD1A entries")
 
-    def test_portal_switch_parity(self):
-        index_html = REPO_DIR / "index.html"
-        ai_html = REPO_DIR / "portfolio_ai.html"
-        classic_html = REPO_DIR / "classic.html"
-        alias_ai_html = REPO_DIR / "ai.html"
+class TestSite(unittest.TestCase):
+    def test_moved_pages_lead_on(self):
+        for name, target in MOVED.items():
+            with self.subTest(page=name):
+                self.assertIn(f'content="0; url={target}"', read(name))
 
-        self.assertTrue(index_html.exists() and ai_html.exists() and classic_html.exists() and alias_ai_html.exists())
-        
-        index_content = index_html.read_text(encoding="utf-8")
-        self.assertIn("portal-switch-banner", index_content)
-        self.assertIn('href="classic.html"', index_content)
-        self.assertIn('href="index.html"', classic_html.read_text(encoding="utf-8"))
-        for alias in (ai_html, alias_ai_html):
-            self.assertIn("url=./", alias.read_text(encoding="utf-8"), f"{alias.name} must lead to the first page")
+    def test_no_page_links_to_a_moved_one(self):
+        for name in PAGES:
+            links = re.findall(r'href="([^"]+)"', read(name))
+            for link in links:
+                with self.subTest(page=name, link=link):
+                    self.assertNotIn(link.split("#")[0].removeprefix("./"), MOVED)
 
-    def test_noscript_fallback_and_theme_transitions(self):
-        """Tickets 27455, 7437, 701: Verify <noscript> fallback, 200ms theme transitions, and research note links."""
-        style_css = (REPO_DIR / "css" / "style.css").read_text(encoding="utf-8")
-        self.assertIn("200ms", style_css)
-        self.assertIn(".noscript-banner", style_css)
+    def test_first_page_leads_to_the_others(self):
+        for name in PAGES[1:]:
+            self.assertIn(f'href="{name}"', read("index.html"))
 
-        # [WHY] index.html is plain HTML that needs no script, so it has no <noscript>; it links the note itself.
-        content = (REPO_DIR / "index.html").read_text(encoding="utf-8")
-        self.assertIn("research/formula_as_type_vs_proof_term_mk_nbg.html", content)
+    def test_degree_not_finished_is_called_so(self):
+        self.assertIn("Candidate", read("business_card.html"))
+        self.assertIn("Expected 2027", read("index.html"))
 
-        note_path = REPO_DIR / "research" / "formula_as_type_vs_proof_term_mk_nbg.md"
-        self.assertTrue(note_path.exists(), "Research note for Ticket 701 must exist")
 
 if __name__ == "__main__":
     unittest.main()
