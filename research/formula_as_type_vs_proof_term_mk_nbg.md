@@ -57,7 +57,7 @@ theorem thm_empty_no_elements : forall (z:Class). z in { x | Bot } -> Bot =
     fn (hIn : z in { x | Bot }) =>
       snd((fst(compr(x. Bot, z)) hIn));
 
-theorem thm_dunaev_proj :
+theorem thm_dunaev_tagged_pair_proj :
   forall (A:Class). forall (B:Class). pr1([A, B]_D) = A /\ pr2([A, B]_D) = B =
   Lam (A:Class) => Lam (B:Class) => dunaev_proj(A, B);
 ```
